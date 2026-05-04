@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#1b1b1b",
+                    "tertiary": "#000000",
+                    "surface-container-low": "#f7f3f2",
+                    "tertiary-fixed": "#e5e2e1",
+                    "surface-container-highest": "#e6e2e1",
+                    "on-primary-fixed-variant": "#484645",
+                    "on-surface-variant": "#4a4640",
+                    "surface-bright": "#fdf8f7",
+                    "surface": "#fdf8f7",
+                    "on-secondary-container": "#6a645a",
+                    "on-primary-fixed": "#1c1b1a",
+                    "surface-tint": "#605e5c",
+                    "secondary-container": "#eae1d5",
+                    "surface-container": "#f1edec",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#cac6c4",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#eae1d5",
+                    "secondary": "#645e54",
+                    "on-secondary-fixed": "#1f1b14",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-background": "#1c1b1b",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed-variant": "#4b463e",
+                    "surface-variant": "#e6e2e1",
+                    "inverse-on-surface": "#f4f0ef",
+                    "primary-fixed": "#e6e2df",
+                    "outline": "#7b766f",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#cec5ba",
+                    "on-tertiary-fixed-variant": "#474746",
+                    "surface-container-high": "#ebe7e6",
+                    "outline-variant": "#ccc6bd",
+                    "tertiary-container": "#1b1b1b",
+                    "inverse-surface": "#313030",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "primary-fixed-dim": "#cac6c4",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-container": "#858383",
+                    "on-primary-container": "#868382",
+                    "primary": "#000000",
+                    "on-surface": "#1c1b1b",
+                    "surface-dim": "#ddd9d8",
+                    "background": "#fdf8f7",
+                    "primary-container": "#1c1b1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0rem",
+                    "lg": "0rem",
+                    "xl": "0rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "16px",
+                    "xl": "240px",
+                    "md": "64px",
+                    "margin": "64px",
+                    "base": "8px",
+                    "gutter": "32px",
+                    "sm": "32px",
+                    "lg": "120px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Noto Serif"],
+                    "display-xl": ["Noto Serif"]
+            },
+            "fontSize": {
+                    "body-md": ["15px", {"lineHeight": "150%", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-lg": ["64px", {"lineHeight": "120%", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "160%", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "130%", "fontWeight": "400"}],
+                    "display-xl": ["120px", {"lineHeight": "110%", "letterSpacing": "-0.02em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #FAF9F6;
+        }
+        .product-card:hover .secondary-image {
+            opacity: 1;
+        }
+        .secondary-image {
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+        .frame-border {
+            border: 1px solid #D2CFC9;
+        }
+    </style>
+</head>
+<body class="text-on-surface font-body-md min-h-screen">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-[#FAF9F6] border-b border-[#D2CFC9] flex justify-between items-center h-20 px-16">
+<div class="flex items-center gap-sm">
+<span class="text-2xl font-headline-lg tracking-widest text-[#1C1B1A]">MOXIORA</span>
+</div>
+<div class="hidden md:flex items-center gap-md">
+<a class="text-[#1C1B1A] border-b border-[#1C1B1A] pb-1 font-label-caps uppercase tracking-[0.2em] text-sm" href="#">Collections</a>
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors duration-300 font-label-caps uppercase tracking-[0.2em] text-sm" href="#">Editorial</a>
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors duration-300 font-label-caps uppercase tracking-[0.2em] text-sm" href="#">Archives</a>
+</div>
+<div class="flex items-center gap-xs">
+<button class="p-2 opacity-100 hover:opacity-70">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="p-2 opacity-100 hover:opacity-70">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="p-2 opacity-100 hover:opacity-70">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</nav>
+<main class="pt-xl px-margin pb-lg">
+<!-- Main Category Title -->
+<header class="mb-lg">
+<h1 class="text-[80px] font-headline-lg uppercase tracking-tight text-primary">FASHION</h1>
+</header>
+<div class="flex gap-gutter relative">
+<!-- Sticky Filter Sidebar -->
+<aside class="w-[240px] sticky top-32 h-fit flex flex-col gap-md">
+<div class="flex flex-col gap-xs">
+<h3 class="font-label-caps text-xs text-[#1C1B1A] mb-xs">CATEGORY</h3>
+<button class="text-left font-body-md text-sm border-b border-[#1C1B1A] w-fit pb-1">All Apparel</button>
+<button class="text-left font-body-md text-sm text-[#D2CFC9] hover:text-[#1C1B1A] w-fit transition-colors">Outerwear</button>
+<button class="text-left font-body-md text-sm text-[#D2CFC9] hover:text-[#1C1B1A] w-fit transition-colors">Tailoring</button>
+<button class="text-left font-body-md text-sm text-[#D2CFC9] hover:text-[#1C1B1A] w-fit transition-colors">Knitwear</button>
+</div>
+<div class="flex flex-col gap-xs">
+<h3 class="font-label-caps text-xs text-[#1C1B1A] mb-xs">MATERIAL</h3>
+<button class="text-left font-body-md text-sm text-[#D2CFC9] hover:text-[#1C1B1A] w-fit transition-colors">Raw Silk</button>
+<button class="text-left font-body-md text-sm text-[#D2CFC9] hover:text-[#1C1B1A] w-fit transition-colors">Merino Wool</button>
+<button class="text-left font-body-md text-sm text-[#D2CFC9] hover:text-[#1C1B1A] w-fit transition-colors">Architectural Cotton</button>
+</div>
+<div class="flex flex-col gap-xs">
+<h3 class="font-label-caps text-xs text-[#1C1B1A] mb-xs">COLLECTION</h3>
+<button class="text-left font-body-md text-sm text-[#D2CFC9] hover:text-[#1C1B1A] w-fit transition-colors">Symmetry '24</button>
+<button class="text-left font-body-md text-sm text-[#D2CFC9] hover:text-[#1C1B1A] w-fit transition-colors">Void Series</button>
+</div>
+</aside>
+<!-- Asymmetric Product Grid -->
+<section class="flex-1 grid grid-cols-1 md:grid-cols-3 gap-y-lg gap-x-gutter">
+<!-- Product 1 (3:4) -->
+<div class="product-card cursor-pointer group col-span-1">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container mb-xs border border-[#D2CFC9]">
+<img alt="Fashion product primary" class="absolute inset-0 w-full h-full object-cover" data-alt="A high-fashion editorial shot of a model wearing a structured black wool coat in a stark, minimalist concrete setting. The lighting is cold and directional, emphasizing the sharp lines of the garment against the neutral, monochromatic background. The aesthetic is elevated and architectural, mirroring the Moxiora brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqk2FYO2Gmknsnlqic8rdo4bku4hevGFAdZqJWTUy4tXeHQDdfpNgls2MdnHM-U5BlCHoi5lvQFxAX-yhRS6GwRavtOlRm1UR5_GAkZQoHWCvUIEq8vD2Pkwt8IX4a55Ayo367ILnYAsJAmCQ3RXePhwT1cPn9y_Y3n08uCWEEZkmcGmWaEw8vSn3j8e8RjebUfa4rnLtnMrZBe8VVPLhZMCy1F42_FzHpTEpnD_t2eL4UApaWV07uol_P6wWTDaKS5siMjxZGzV16"/>
+<img alt="Fashion product detail" class="secondary-image absolute inset-0 w-full h-full object-cover" data-alt="A close-up detail shot of high-end black wool fabric showing the intricate texture and precise stitching of a designer coat. The lighting is soft but high-contrast, highlighting the quality of the material in a minimalist, studio environment. The color palette is dominated by deep blacks and subtle grey highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzXvXG4UhUAtYCyvJym7ArQtzK_uuTEuCBdEaE8Y51DEQ92O_1b5wsQ-75efuqfmF3l9eIDGK1LuJqhQeYa2l2XD5OVfjop3vbJjXvzgjTwhHyHwsGBJzd4IrFC1ZnKlKc_XZPTDVmfhIL2yfTlzjNYYkuFm2PKZ-kCvSEQnPi0zv9ECu_mbhNh9sxzSDLF507TKh9FRV9AGnXklwk_kPS4vrw4XkHBTQieMtoI78xR8F9_nBpwK_lZP_GqMAjNVEVvmGDFfrp3JAE"/>
+</div>
+<div class="flex justify-between items-baseline pt-xs">
+<h2 class="font-body-md text-[14px] uppercase tracking-wider text-primary">Structural Overcoat</h2>
+<span class="font-body-md text-[14px] text-primary">USD 1,240</span>
+</div>
+</div>
+<!-- Product 2 (1:1) -->
+<div class="product-card cursor-pointer group col-span-1 mt-md">
+<div class="relative aspect-square overflow-hidden bg-surface-container mb-xs border border-[#D2CFC9]">
+<img alt="Fashion product primary" class="absolute inset-0 w-full h-full object-cover" data-alt="A minimalist studio portrait of a model in a voluminous white silk blouse with avant-garde draping. The background is a soft off-white, matching the Moxiora color palette, creating a serene and high-end editorial feel. Light-mode aesthetic with soft, diffused shadows that emphasize the fluidity of the fabric." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNO8ncynJyhdZlxUUU8qJEzzNZWL1V73rF0lX7jt-KvJTAejt5JjxZTwDjAYLyWbCuTt3brWH5Cl0Camx_syTCuB7u9q8Q0GL6fn06Rz3SBn8LHugvH2mPR1UE7Q3RzzlPhzV8ihroTLZ5TUO_WSC1AKDeE9ForsZXfXZuOPfAg8R2PoV4nF1ATTMQ9ovT5IYlXXtIXQX5RNQrB7cRi52qEw-uGAtjptPAHx5wzUMy3Hr8HtULxAHUbE00Wfhp9Z1ZAqRI1AwIpGL5"/>
+<img alt="Fashion product secondary" class="secondary-image absolute inset-0 w-full h-full object-cover" data-alt="A secondary angle of a draped white silk blouse, showing the movement of the material as the model turns away from the camera. The lighting remains bright and clean, maintaining the minimalist, editorial atmosphere of the digital gallery. The high-contrast, pure-white palette is sophisticated and modern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSHb1ZfdA-d9ep25pDt521ZkTdYipWS9mFrZQeFnnBygos-RPvOzWlACP_sMiVqveKKiaCYyXWcIi3ZBT0u78_9PxBt8JTlnI1MymBHgx6IDYKnr73PuElFFcfpcIosueuc8jQqulmgDJzksVmG_hQSQML0McwAkpA7iXvYAWWrCZOQcNGSzT9QajXw6dlwiozM_-Jl2Q5TzUCNpi38kt-bzfDsJlv7Zr1vbhYOIP_7OQg1CBAY8mSldBW9cFo_dRP1M0lB2WDHXvJ"/>
+</div>
+<div class="flex justify-between items-baseline pt-xs">
+<h2 class="font-body-md text-[14px] uppercase tracking-wider text-primary">Sculpted Silk Blouse</h2>
+<span class="font-body-md text-[14px] text-primary">USD 890</span>
+</div>
+</div>
+<!-- Product 3 (3:4) -->
+<div class="product-card cursor-pointer group col-span-1">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container mb-xs border border-[#D2CFC9]">
+<img alt="Fashion product primary" class="absolute inset-0 w-full h-full object-cover" data-alt="A full-length fashion shot featuring a model in tailored charcoal trousers and a matching vest, standing in a large, empty gallery space with natural light streaming through a skylight. The composition is clean and centered, utilizing massive whitespace around the subject to create a prestigious and quiet luxury mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWkzfhSFeqHfMtbkKmY6tne7EjlDlnUwTfVWOLiz5-Uk-C0HPdk5DxSTVeA-kXwjXc3SNicoQHk7ihTZw3yYAUveiOtnUrxKN7cOfZJRRzesI5bjCkvEQgvqGMdZkeL9hKI7hLUHswvWx0zhbAYKoes4zHQAIEKVLohsk0d8dly1auLeVLWOFfNFFZHanxb93UYmV451BNgtQa929rnQf5BC4r3IT1yI0eNUEl1U_8EoGVQ_q-7uhZ0Vm-mDGxaisQyYfhMOuEQ426"/>
+<img alt="Fashion product secondary" class="secondary-image absolute inset-0 w-full h-full object-cover" data-alt="A detail shot focusing on the waist and pocket construction of tailored charcoal trousers. The image emphasizes the 1px sharp lines and structural integrity of the design. The lighting is natural and soft, preserving the neutral tones of the fabric and the minimalist background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByye_h2XcxHjqvhyjnBrE2aYfG12aBrQ2TeVk_tZkMnSoHWlKNHYqRge3wzrCBfBElRUvVsnGLYGadhSrTM-svWWBPO9r_hyQEOAZo0Q2n5-2uW5WqmNpmhjX8FRzTBFZ26v1b9FeJMwzKr8APC2vpBmqcuYYtN7C_HwnB1qylYwLTuyS1F5Oy_Cum5HAZJTizSEkuyEdBwnbky02LfxL0ZqUJAZgLxnx8sJYCZzRY_8sEs_doabgsBIFCt-Q4kIuIIc18HAIZfCgW"/>
+</div>
+<div class="flex justify-between items-baseline pt-xs">
+<h2 class="font-body-md text-[14px] uppercase tracking-wider text-primary">Column Trousers</h2>
+<span class="font-body-md text-[14px] text-primary">USD 650</span>
+</div>
+</div>
+<!-- Product 4 (1:1) -->
+<div class="product-card cursor-pointer group col-span-1">
+<div class="relative aspect-square overflow-hidden bg-surface-container mb-xs border border-[#D2CFC9]">
+<img alt="Fashion product primary" class="absolute inset-0 w-full h-full object-cover" data-alt="An artistic composition of a folded beige cashmere sweater sitting on a marble plinth in a bright, airy studio. The aesthetic is one of architectural purity, focusing on the texture of the knit and the soft, neutral color palette. The image feels like a museum display rather than a product shot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHTwQtr44M3mELIySJ6yNAeZMC_spak2gLKyTgxjB2LPSyRdoNIsGZaCqLyP2wGBY5WOhmXA5HcRIpXqcCChlhdP03bm3RXZONpSS8ZI-8ueoDU8Xmnn09vANMqTaHKulO4liIXSvXaOKjsAV0f-IHhlfmhdfeDe0rKjohZrGlcvV4CW8L9mi6MNrRzSH5VkzlNazVqasntReTN5Esumd3icOPi98k0iPsSbDySw3v31z5EIDl3JDQGlvbzdJHEwjbweAUyPlmQQZT"/>
+<img alt="Fashion product secondary" class="secondary-image absolute inset-0 w-full h-full object-cover" data-alt="A close-up of the weave pattern in a premium beige cashmere knit. The lighting captures the individual fibers and the warmth of the material, maintaining the high-end, editorial minimalist style of the collection. The color palette is composed of soft tans and creamy whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSPY0bmMT05qw9dd9rBDEtMykQebbEb3z5IQGmTWxwOOcwqaYB0jGWUZz_AymRSdMLZOdb_7dD2GkYUyXk9mwmw6X2qBV5RQTHWERspLIM0_kFUH_rceVS2PAolYt7NXAUSf6q2OD2NnxiCXidb7fLdYqhSa4A4xDROf2vqs0EJ0jNZiPJNqF1Zo-7OuuNyIdXA5qS9xEb9S7DfbCabHzRhHOr8Nm3SgFdcg7SVFcX8SX_3aINxYzUxH5CF89Y-fvGWiz-j98rlmB2"/>
+</div>
+<div class="flex justify-between items-baseline pt-xs">
+<h2 class="font-body-md text-[14px] uppercase tracking-wider text-primary">Cashmere Shell</h2>
+<span class="font-body-md text-[14px] text-primary">USD 520</span>
+</div>
+</div>
+<!-- Product 5 (3:4) -->
+<div class="product-card cursor-pointer group col-span-1 mt-lg">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container mb-xs border border-[#D2CFC9]">
+<img alt="Fashion product primary" class="absolute inset-0 w-full h-full object-cover" data-alt="A model wearing a floor-length black column dress standing in a modernist courtyard with sharp, geometric shadows. The dress is the focal point, its simple silhouette contrasting against the complex play of light and shadow on the concrete walls. The mood is silent, powerful, and avant-garde." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHI8KigD4HIsO8DR7cExcQ4lMC7_C40qlV7Jfl6rR7Gv4QEe6mNI_CGNjKblhAIl-11DS7kpF_NYajpBX7-7uKQ8BAsLgdDuQwp7MK8ksZPooE7okAGeorLvHtlh5bz_LT0L4zyccn06TYb-tKlCodhqQrvojJCDzqBNjDeXAg3Q1viR2nNFSdINc98GmF1lkdjtpo-IHE1z6RTm6WQn8uiFMkU-2AJ7HnYF2x-ZeVqe5m0JwOkGCdiuW4ikWp5m5MHJ1qm93eSGYz"/>
+<img alt="Fashion product secondary" class="secondary-image absolute inset-0 w-full h-full object-cover" data-alt="A back detail shot of a black column dress, highlighting the seamless construction and the elegant drape of the fabric. The setting is minimal, with high-key lighting that creates a sharp separation between the subject and the off-white background, embodying the Moxiora aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBExu1y5OPqlBgyzcjlfmmr0idQnJ0bxBGUND0zoCvoqfVdsS_CgBMLOik0t79QLyT28CIM5rBGXSvV3ICXk1BLEyMw-2YQdkGdlmBu_3iYnIPaIajewCZ1mcRhxgE6reufJntXAXBDXzq6DZmD-uR4IhunMehS0Owl2KRG4FctZvmYpouu_O0PKwFBVmULMSxePurPQDjoUhprpWKATBJajjuT9q5Wo-FkOlTpcLZ3qBTc8wqi1h_q2wSZLtrBfZH2JR-cM9_rG29"/>
+</div>
+<div class="flex justify-between items-baseline pt-xs">
+<h2 class="font-body-md text-[14px] uppercase tracking-wider text-primary">Void Column Dress</h2>
+<span class="font-body-md text-[14px] text-primary">USD 1,100</span>
+</div>
+</div>
+<!-- Product 6 (1:1) -->
+<div class="product-card cursor-pointer group col-span-1">
+<div class="relative aspect-square overflow-hidden bg-surface-container mb-xs border border-[#D2CFC9]">
+<img alt="Fashion product primary" class="absolute inset-0 w-full h-full object-cover" data-alt="A lifestyle shot of a high-end leather handbag resting on a mid-century modern chair. The room is filled with soft, natural light, creating a serene and premium atmosphere. The color palette is dominated by muted earth tones and rich blacks, reflecting the sophisticated brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdU5ytJoL_XdkVLKy26MVwnTRnjEpw4FezR4k2fPaYKrNs982oFASasfYxKNcOF_TFO3tjnvpM2Q4DiVDRH8s9fRtxsTJOcy7p49vYmTw8kfSA7-qLUqui2E99hHcL9SeHdMZrGbYxo_2eGc4J5Xpj8EsW8GDdLMVBExZ1CEUAu5--L7B5Tmur2aGHuFe1ZsHg0-li29OPrfhUR-oX8ZXKDbpPRbIX-GXgZbr_sTuMlvZPz-WmvAZO5qup_zSCSHj4Eu8pnibf1k7d"/>
+<img alt="Fashion product secondary" class="secondary-image absolute inset-0 w-full h-full object-cover" data-alt="A detail shot of the silver hardware and fine leather grain on a designer handbag. The lighting is precise, emphasizing the luxury craftsmanship and the clean, structural lines of the accessory. The background is a blurred, minimalist interior in soft beige." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsxDDii9rUvzEDsznnLJRFH3S3U92909dgf750O3s5qWXMdYm_NR4oxWuX95An8i6rCqGf5x4YZwiLFtQgoTlmMUkQl3F53m_7skKnCYrWERYuIjl5Ar8gHE5JJRUTQ8L8L0m-ExuuNBClAUpoZqs9zdLQlPmcWX75bheR2rBKFCIJaF-e77ig8R9a4JQt8b10gLtHhjRAL2rTNBm5f--UA0tq-tqSSIL_8uqhO_o4YNvl5GHvwiq8rBLv-1bcJv7QK-Y7NB7u3sPa"/>
+</div>
+<div class="flex justify-between items-baseline pt-xs">
+<h2 class="font-body-md text-[14px] uppercase tracking-wider text-primary">Symmetry Totebag</h2>
+<span class="font-body-md text-[14px] text-primary">USD 1,450</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Editorial Callout -->
+<div class="mt-lg pt-lg border-t border-[#D2CFC9] flex flex-col items-center text-center">
+<span class="font-label-caps text-xs mb-xs">THE MANIFESTO</span>
+<p class="font-headline-md max-w-2xl text-primary italic leading-relaxed">
+                "We do not design garments for the temporary. We curate structures for the permanent, where every stitch is a response to architectural theory."
+            </p>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#FAF9F6] border-t border-[#D2CFC9] flex flex-col md:flex-row justify-between items-center py-20 px-16 w-full">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="text-lg font-headline-lg tracking-tighter text-[#1C1B1A]">MOXIORA</span>
+<span class="font-label-caps text-xs uppercase tracking-widest text-[#D2CFC9] text-center md:text-left">© 2024 MOXIORA. ARCHITECTURAL PURITY IN COMMERCE.</span>
+</div>
+<div class="flex gap-md mt-10 md:mt-0">
+<a class="font-label-caps text-xs uppercase tracking-widest text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors" href="#">Privacy</a>
+<a class="font-label-caps text-xs uppercase tracking-widest text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors" href="#">Terms</a>
+<a class="font-label-caps text-xs uppercase tracking-widest text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors" href="#">Journal</a>
+<a class="font-label-caps text-xs uppercase tracking-widest text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors" href="#">Contact</a>
+</div>
+</footer>
+<!-- Viewport Frame -->
+<div class="fixed inset-0 pointer-events-none border border-[#D2CFC9] m-4 z-[100]"></div>
+<script src="../shared/app.js"></script>
+</body></html>

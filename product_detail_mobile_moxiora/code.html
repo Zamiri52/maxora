@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "tertiary": "#000000",
+                        "surface-container-low": "#f7f3f2",
+                        "tertiary-fixed": "#e5e2e1",
+                        "surface-container-highest": "#e6e2e1",
+                        "on-primary-fixed-variant": "#484645",
+                        "on-surface-variant": "#4a4640",
+                        "surface-bright": "#fdf8f7",
+                        "surface": "#fdf8f7",
+                        "on-secondary-container": "#6a645a",
+                        "on-primary-fixed": "#1c1b1a",
+                        "surface-tint": "#605e5c",
+                        "secondary-container": "#eae1d5",
+                        "surface-container": "#f1edec",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#cac6c4",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#eae1d5",
+                        "secondary": "#645e54",
+                        "on-secondary-fixed": "#1f1b14",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-background": "#1c1b1b",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#4b463e",
+                        "surface-variant": "#e6e2e1",
+                        "inverse-on-surface": "#f4f0ef",
+                        "primary-fixed": "#e6e2df",
+                        "outline": "#7b766f",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#cec5ba",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "surface-container-high": "#ebe7e6",
+                        "outline-variant": "#ccc6bd",
+                        "tertiary-container": "#1b1b1b",
+                        "inverse-surface": "#313030",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "primary-fixed-dim": "#cac6c4",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#858383",
+                        "on-primary-container": "#868382",
+                        "primary": "#000000",
+                        "on-surface": "#1c1b1b",
+                        "surface-dim": "#ddd9d8",
+                        "background": "#fdf8f7",
+                        "primary-container": "#1c1b1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "16px",
+                        "xl": "240px",
+                        "md": "64px",
+                        "margin": "64px",
+                        "base": "8px",
+                        "gutter": "32px",
+                        "sm": "32px",
+                        "lg": "120px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter", "sans-serif"],
+                        "label-caps": ["Inter", "sans-serif"],
+                        "headline-lg": ["Noto Serif", "serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "headline-md": ["Noto Serif", "serif"],
+                        "display-xl": ["Noto Serif", "serif"]
+                    },
+                    "fontSize": {
+                        "body-md": ["15px", {"lineHeight": "150%", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-lg": ["64px", {"lineHeight": "120%", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "160%", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "130%", "fontWeight": "400"}],
+                        "display-xl": ["120px", {"lineHeight": "110%", "letterSpacing": "-0.02em", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        body {
+            background-color: #FAF9F6;
+        }
+        /* Hide scrollbar for gallery */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface font-body-md min-h-screen flex flex-col relative">
+<!-- Top Navigation Bar -->
+<header class="bg-[#FAF9F6] text-[#1C1B1A] font-serif uppercase tracking-[0.2em] text-sm flex justify-between items-center h-20 px-6 md:px-16 w-full fixed top-0 z-50 border-b border-[#D2CFC9]">
+<div class="flex items-center space-x-4 md:hidden">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</div>
+<div class="text-2xl font-serif tracking-widest text-[#1C1B1A] cursor-pointer">MOXIORA</div>
+<nav class="hidden md:flex space-x-8">
+<a class="text-[#1C1B1A] border-b border-[#1C1B1A] pb-1 hover:text-[#1C1B1A] transition-colors duration-300" href="#">Collections</a>
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors duration-300" href="#">Editorial</a>
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors duration-300" href="#">Archives</a>
+</nav>
+<div class="flex items-center space-x-4">
+<span class="material-symbols-outlined cursor-pointer" data-icon="search">search</span>
+<span class="material-symbols-outlined cursor-pointer" data-icon="shopping_bag">shopping_bag</span>
+<span class="hidden md:block material-symbols-outlined cursor-pointer" data-icon="person">person</span>
+</div>
+</header>
+<main class="flex-grow pt-20 pb-24">
+<!-- Vertical Image Gallery -->
+<section class="w-full flex flex-col">
+<div class="w-full aspect-[3/4] bg-surface-container overflow-hidden">
+<img alt="Product Main View" class="w-full h-full object-cover" data-alt="A high-fashion, minimalist editorial photograph of a structured charcoal wool blazer hanging against a textured off-white architectural wall. The lighting is soft and diffused, creating subtle shadows that emphasize the sharp tailoring and premium fabric texture. The overall aesthetic is clean and commanding, aligning with a luxury brand identity focused on slow digital experiences and architectural purity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIGsFhOwtYRYSG3teRI-6kfpSESzjpsPf8ZZjiFAK5SdAZNeZIlzd2waDlOSDPyifK8yu9sEEg-zkCiiNxoMBgovp1oZLcAmvkPlWILiIELi18aRg3PxW3SSoqeWdseq7pjmxTtUdl0WFdbnWP5NXHHIhkVBzCuWXhZKDxFXN2lfsOfbAyfMEZPWptk3aJLg8vRkfeWxrauI5mkxnL1Js6pQ3GtJdFQt8yRvINf5_lmu93soOT8HOXeyqZSYVskdXgFokJ_yTw16Sk"/>
+</div>
+<div class="w-full aspect-[3/4] bg-surface-container overflow-hidden">
+<img alt="Product Detail View" class="w-full h-full object-cover" data-alt="A close-up, macro shot highlighting the intricate stitching and bone button detail of a luxury wool garment. The color palette consists of deep blacks and soft creams, presented with high-key lighting to emphasize the material's tactile quality. The composition is artistic and minimalist, reflecting a curated, digital gallery atmosphere where the product is treated as a piece of sculpture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpioNNKQwfVJxRNepgzxX6g91Js3KazawlBFu6F6cJmGQUj3AJ3pFYiCsTfRMph_-2TmqYAGTP5jRHIsARkoDcNNcDuMPTN5yaZ-ESMOGBfhvBm--AVgLIqdGLkbAqcXXMR6F8_TsX-XNjMskeWRYqD-z1mCPtaJ4ptpa-IV7D9ftC_KrQM1VRzTxf66rIc3YN_mypOOuSvQ5sA7gTY4w1xblZfnOy0HHLdNc45SusIhsoIrdQnPmLUVqVaTHBK_Q2tZucYjIRNatv"/>
+</div>
+</section>
+<!-- Product Details Panel -->
+<article class="px-xs py-md bg-[#FAF9F6] flex flex-col">
+<!-- Breadcrumbs -->
+<nav class="flex items-center space-x-2 mb-xs text-[10px] uppercase font-label-caps tracking-widest text-outline">
+<a class="hover:text-primary" href="#">Home</a>
+<span class="material-symbols-outlined !text-[10px]" data-icon="chevron_right">chevron_right</span>
+<a class="hover:text-primary" href="#">Collections</a>
+<span class="material-symbols-outlined !text-[10px]" data-icon="chevron_right">chevron_right</span>
+<span class="text-on-surface">Outerwear</span>
+</nav>
+<!-- Product Title & Price -->
+<div class="mb-md">
+<h1 class="font-headline-md text-headline-md text-primary mb-2">Sculptural Wool Blazer</h1>
+<p class="font-body-lg text-body-lg text-primary">$840.00 USD</p>
+</div>
+<!-- Description -->
+<div class="mb-lg">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed max-w-md">
+                    Crafted from fine-spun Italian wool, this piece represents our pursuit of architectural purity. The silhouette is defined by sharp, internal structure that maintains its form while providing effortless movement. A cornerstone of the Permanent Collection.
+                </p>
+</div>
+<!-- Configuration / Options -->
+<div class="flex flex-col space-y-md mb-lg">
+<div>
+<span class="font-label-caps text-label-caps uppercase block mb-4">Color — Charcoal</span>
+<div class="flex space-x-4">
+<div class="w-8 h-8 border border-primary p-0.5">
+<div class="w-full h-full bg-[#1C1B1A]"></div>
+</div>
+<div class="w-8 h-8 border border-outline-variant p-0.5 cursor-pointer opacity-50">
+<div class="w-full h-full bg-[#D2CFC9]"></div>
+</div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-center mb-4">
+<span class="font-label-caps text-label-caps uppercase">Size</span>
+<button class="text-[10px] uppercase underline tracking-widest">Size Guide</button>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<button class="border border-primary py-3 font-label-caps text-[12px]">XS</button>
+<button class="border border-outline-variant py-3 font-label-caps text-[12px] text-outline">S</button>
+<button class="border border-outline-variant py-3 font-label-caps text-[12px] text-outline">M</button>
+<button class="border border-outline-variant py-3 font-label-caps text-[12px] text-outline">L</button>
+</div>
+</div>
+</div>
+<!-- Accordions -->
+<div class="border-t border-b border-[#D2CFC9]">
+<details class="group cursor-pointer">
+<summary class="flex justify-between items-center py-6 list-none">
+<span class="font-label-caps text-label-caps uppercase">Product Details</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="pb-6 text-body-md text-on-surface-variant space-y-4">
+<p>Composition: 100% Virgin Wool. Lining: 100% Cupro.</p>
+<p>Made in Portugal using ethically sourced materials from historical Italian mills.</p>
+<ul class="list-disc pl-5 space-y-1">
+<li>Internal canvas reinforcement</li>
+<li>Natural bone buttons</li>
+<li>Functional sleeve vents</li>
+</ul>
+</div>
+</details>
+<details class="group cursor-pointer border-t border-[#D2CFC9]">
+<summary class="flex justify-between items-center py-6 list-none">
+<span class="font-label-caps text-label-caps uppercase">Shipping &amp; Returns</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="pb-6 text-body-md text-on-surface-variant">
+<p>Complimentary express shipping on all orders over $500. We offer a 14-day return window for a full refund or exchange, provided items are in original condition with tags attached.</p>
+</div>
+</details>
+</div>
+<!-- Editorial Moment -->
+<div class="py-lg text-center">
+<p class="font-headline-md italic text-primary leading-tight">
+                    "Design is not for philosophy, it's for life."
+                </p>
+<span class="font-label-caps text-[10px] uppercase tracking-[0.3em] text-outline mt-xs block">— THE MOXIORA ARCHIVE</span>
+</div>
+</article>
+</main>
+<!-- Fixed Footer Section (The Shell) -->
+<footer class="bg-[#FAF9F6] text-[#1C1B1A] font-serif text-xs uppercase tracking-widest border-t border-[#D2CFC9] py-20 px-6 md:px-16 w-full flex flex-col md:flex-row justify-between items-center">
+<div class="text-lg font-serif tracking-tighter mb-8 md:mb-0">MOXIORA</div>
+<div class="flex space-x-8 mb-8 md:mb-0">
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A]" href="#">Privacy</a>
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A]" href="#">Terms</a>
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A]" href="#">Journal</a>
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A]" href="#">Contact</a>
+</div>
+<div class="text-[#D2CFC9] text-center md:text-right">
+            © 2024 MOXIORA. ARCHITECTURAL PURITY IN COMMERCE.
+        </div>
+</footer>
+<!-- Fixed Add To Bag Button -->
+<div class="fixed bottom-0 left-0 w-full bg-[#FAF9F6] p-4 border-t border-[#D2CFC9] md:hidden">
+<button class="w-full h-14 bg-[#1C1B1A] text-white font-label-caps text-sm uppercase tracking-[0.2em] transition-opacity active:opacity-70">
+            Add to Bag
+        </button>
+</div>
+<!-- Desktop Sidebar-style Add to Bag (Floating interaction alternative) -->
+<div class="hidden md:block fixed right-16 bottom-16">
+<button class="bg-[#1C1B1A] text-white px-12 py-5 font-label-caps text-sm uppercase tracking-[0.2em] hover:opacity-90 transition-all">
+            Add to Bag — $840
+        </button>
+</div>
+<!-- The "Frame" Visual Token -->
+<div class="fixed inset-0 pointer-events-none border border-[#D2CFC9] m-4 hidden lg:block z-[60]"></div>
+<script src="../shared/app.js"></script>
+</body></html>

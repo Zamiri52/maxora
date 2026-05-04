@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300;1,400;1,600&amp;family=Inter:wght@400;600&amp;family=Noto+Serif:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#1b1b1b",
+                    "tertiary": "#000000",
+                    "surface-container-low": "#f7f3f2",
+                    "tertiary-fixed": "#e5e2e1",
+                    "surface-container-highest": "#e6e2e1",
+                    "on-primary-fixed-variant": "#484645",
+                    "on-surface-variant": "#4a4640",
+                    "surface-bright": "#fdf8f7",
+                    "surface": "#fdf8f7",
+                    "on-secondary-container": "#6a645a",
+                    "on-primary-fixed": "#1c1b1a",
+                    "surface-tint": "#605e5c",
+                    "secondary-container": "#eae1d5",
+                    "surface-container": "#f1edec",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#cac6c4",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#eae1d5",
+                    "secondary": "#645e54",
+                    "on-secondary-fixed": "#1f1b14",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-background": "#1c1b1b",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed-variant": "#4b463e",
+                    "surface-variant": "#e6e2e1",
+                    "inverse-on-surface": "#f4f0ef",
+                    "primary-fixed": "#e6e2df",
+                    "outline": "#7b766f",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#cec5ba",
+                    "on-tertiary-fixed-variant": "#474746",
+                    "surface-container-high": "#ebe7e6",
+                    "outline-variant": "#ccc6bd",
+                    "tertiary-container": "#1b1b1b",
+                    "inverse-surface": "#313030",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "primary-fixed-dim": "#cac6c4",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-container": "#858383",
+                    "on-primary-container": "#868382",
+                    "primary": "#000000",
+                    "on-surface": "#1c1b1b",
+                    "surface-dim": "#ddd9d8",
+                    "background": "#fdf8f7",
+                    "primary-container": "#1c1b1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "16px",
+                    "xl": "240px",
+                    "md": "64px",
+                    "margin": "64px",
+                    "base": "8px",
+                    "gutter": "32px",
+                    "sm": "32px",
+                    "lg": "120px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Noto Serif"],
+                    "display-xl": ["Noto Serif"],
+                    "serif-accent": ["Cormorant Garamond", "serif"],
+                    "switzer": ["Inter", "sans-serif"]
+            },
+            "fontSize": {
+                    "body-md": ["15px", {"lineHeight": "150%", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-lg": ["64px", {"lineHeight": "120%", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "160%", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "130%", "fontWeight": "400"}],
+                    "display-xl": ["120px", {"lineHeight": "110%", "letterSpacing": "-0.02em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #FAF9F6;
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+        .frame-border {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border: 1px solid #D2CFC9;
+            pointer-events: none;
+            z-index: 50;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        .contact-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 64px;
+            font-style: italic;
+            font-weight: 400;
+        }
+        .email-link {
+            font-size: 32px;
+            font-family: 'Inter', sans-serif;
+            text-decoration: underline;
+            text-underline-offset: 8px;
+            text-decoration-thickness: 1px;
+        }
+        .hours-text {
+            font-size: 13px;
+            color: #8C857B;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- Viewport Frame -->
+<div class="frame-border"></div>
+<!-- TopNavBar -->
+<nav class="bg-[#FAF9F6] dark:bg-[#1C1B1A] flex justify-between items-center h-20 px-16 w-full border-b border-[#D2CFC9] dark:border-[#333230] fixed top-0 z-40">
+<div class="text-2xl font-serif tracking-widest text-[#1C1B1A] dark:text-[#FAF9F6]">MOXIORA</div>
+<div class="hidden md:flex items-center space-x-sm">
+<a class="font-serif uppercase tracking-[0.2em] text-sm text-[#D2CFC9] dark:text-[#333230] hover:text-[#1C1B1A] dark:hover:text-[#FAF9F6] transition-colors duration-300" href="#">Collections</a>
+<a class="font-serif uppercase tracking-[0.2em] text-sm text-[#D2CFC9] dark:text-[#333230] hover:text-[#1C1B1A] dark:hover:text-[#FAF9F6] transition-colors duration-300" href="#">Editorial</a>
+<a class="font-serif uppercase tracking-[0.2em] text-sm text-[#D2CFC9] dark:text-[#333230] hover:text-[#1C1B1A] dark:hover:text-[#FAF9F6] transition-colors duration-300" href="#">Archives</a>
+<a class="font-serif uppercase tracking-[0.2em] text-sm text-[#1C1B1A] dark:text-[#FAF9F6] border-b border-[#1C1B1A] dark:border-[#FAF9F6] pb-1" href="#">Contact</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="material-symbols-outlined text-[#1C1B1A] dark:text-[#FAF9F6]">search</button>
+<button class="material-symbols-outlined text-[#1C1B1A] dark:text-[#FAF9F6]">shopping_bag</button>
+<button class="material-symbols-outlined text-[#1C1B1A] dark:text-[#FAF9F6]">person</button>
+</div>
+</nav>
+<!-- Main Content: Mathematically Centered -->
+<main class="min-h-screen flex items-center justify-center pt-20 pb-20">
+<div class="max-w-[600px] w-full px-xs md:px-0 text-left">
+<!-- Header Section -->
+<div class="mb-md">
+<h1 class="contact-title text-tertiary">Contact</h1>
+</div>
+<!-- Email Block -->
+<div class="mb-md">
+<a class="email-link text-tertiary block hover:opacity-70 transition-opacity duration-300" href="mailto:contact@moxiorallc.com">
+                    contact@moxiorallc.com
+                </a>
+</div>
+<!-- Informational Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter pt-md border-t border-[#D2CFC9]">
+<div class="space-y-base">
+<p class="hours-text">General Inquiries</p>
+<p class="font-body-md text-on-surface-variant">We aim to respond to all inquiries within two business cycles. Our correspondence reflects our commitment to architectural precision.</p>
+</div>
+<div class="space-y-base">
+<p class="hours-text">Studio Hours</p>
+<div class="font-body-md text-on-surface-variant">
+<p>Mon — Fri / 09:00 — 18:00 EST</p>
+<p>Sat — Sun / By Appointment Only</p>
+</div>
+</div>
+</div>
+<!-- Editorial Callout -->
+<div class="mt-lg pt-md border-t border-[#D2CFC9]">
+<p class="font-serif italic text-body-lg text-secondary">
+                    "Form follows function, but the conversation defines the intent. We invite the dialogue that shapes our future archives."
+                </p>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#FAF9F6] dark:bg-[#1C1B1A] border-t border-[#D2CFC9] dark:border-[#333230] flex flex-col md:flex-row justify-between items-center py-20 px-16 w-full">
+<div class="text-lg font-serif tracking-tighter text-[#1C1B1A] dark:text-[#FAF9F6] mb-8 md:mb-0">MOXIORA</div>
+<div class="flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-12">
+<p class="font-serif text-xs uppercase tracking-widest text-[#1C1B1A] dark:text-[#FAF9F6]">
+                © 2024 MOXIORA. ARCHITECTURAL PURITY IN COMMERCE.
+            </p>
+<div class="flex space-x-6">
+<a class="font-serif text-xs uppercase tracking-widest text-[#D2CFC9] dark:text-[#333230] hover:text-[#1C1B1A] dark:hover:text-[#FAF9F6]" href="#">Privacy</a>
+<a class="font-serif text-xs uppercase tracking-widest text-[#D2CFC9] dark:text-[#333230] hover:text-[#1C1B1A] dark:hover:text-[#FAF9F6]" href="#">Terms</a>
+<a class="font-serif text-xs uppercase tracking-widest text-[#D2CFC9] dark:text-[#333230] hover:text-[#1C1B1A] dark:hover:text-[#FAF9F6]" href="#">Journal</a>
+<a class="font-serif text-xs uppercase tracking-widest underline text-[#1C1B1A] dark:text-[#FAF9F6]" href="#">Contact</a>
+</div>
+</div>
+</footer>
+<!-- Bottom Nav for Mobile Suppression as per "The Destination Rule" - Contact is a focused journey -->
+<script src="../shared/app.js"></script>
+</body></html>

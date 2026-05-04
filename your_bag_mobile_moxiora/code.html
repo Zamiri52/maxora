@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MOXIORA | Shopping Bag</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "tertiary": "#000000",
+                        "surface-container-low": "#f7f3f2",
+                        "tertiary-fixed": "#e5e2e1",
+                        "surface-container-highest": "#e6e2e1",
+                        "on-primary-fixed-variant": "#484645",
+                        "on-surface-variant": "#4a4640",
+                        "surface-bright": "#fdf8f7",
+                        "surface": "#fdf8f7",
+                        "on-secondary-container": "#6a645a",
+                        "on-primary-fixed": "#1c1b1a",
+                        "surface-tint": "#605e5c",
+                        "secondary-container": "#eae1d5",
+                        "surface-container": "#f1edec",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#cac6c4",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#eae1d5",
+                        "secondary": "#645e54",
+                        "on-secondary-fixed": "#1f1b14",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-background": "#1c1b1b",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#4b463e",
+                        "surface-variant": "#e6e2e1",
+                        "inverse-on-surface": "#f4f0ef",
+                        "primary-fixed": "#e6e2df",
+                        "outline": "#7b766f",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#cec5ba",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "surface-container-high": "#ebe7e6",
+                        "outline-variant": "#ccc6bd",
+                        "tertiary-container": "#1b1b1b",
+                        "inverse-surface": "#313030",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "primary-fixed-dim": "#cac6c4",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#858383",
+                        "on-primary-container": "#868382",
+                        "primary": "#000000",
+                        "on-surface": "#1c1b1b",
+                        "surface-dim": "#ddd9d8",
+                        "background": "#fdf8f7",
+                        "primary-container": "#1c1b1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "16px",
+                        "xl": "240px",
+                        "md": "64px",
+                        "margin": "64px",
+                        "base": "8px",
+                        "gutter": "32px",
+                        "sm": "32px",
+                        "lg": "120px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "headline-lg": ["Noto Serif"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Noto Serif"],
+                        "display-xl": ["Noto Serif"]
+                    },
+                    "fontSize": {
+                        "body-md": ["15px", {"lineHeight": "150%", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-lg": ["64px", {"lineHeight": "120%", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "160%", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "130%", "fontWeight": "400"}],
+                        "display-xl": ["120px", {"lineHeight": "110%", "letterSpacing": "-0.02em", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        body {
+            background-color: #FAF9F6;
+            margin: 0;
+            overflow-x: hidden;
+        }
+        /* Custom Frame Effect */
+        .viewport-frame {
+            position: fixed;
+            inset: 0;
+            border: 1px solid #D2CFC9;
+            pointer-events: none;
+            z-index: 100;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md">
+<div class="viewport-frame"></div>
+<!-- Header (Shared Component Background) -->
+<header class="fixed top-0 left-0 w-full h-20 px-6 md:px-16 flex justify-between items-center bg-[#FAF9F6] border-b border-[#D2CFC9] z-40">
+<div class="font-serif text-2xl tracking-widest text-[#1C1B1A]">MOXIORA</div>
+<div class="flex gap-sm">
+<span class="material-symbols-outlined cursor-pointer" data-icon="search">search</span>
+<span class="material-symbols-outlined cursor-pointer" data-icon="person">person</span>
+<span class="material-symbols-outlined cursor-pointer" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</header>
+<!-- Background Content (Simulated underlying page) -->
+<main class="pt-20 px-6 md:px-16 min-h-screen opacity-30">
+<section class="py-lg">
+<h1 class="font-headline-lg text-headline-lg mb-md">THE NEW MONOCHROME</h1>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<img class="w-full aspect-[3/4] object-cover grayscale" data-alt="A sophisticated editorial fashion photograph of a model in architectural black knitwear, standing against a clean cream-colored concrete wall. The lighting is harsh and directional, creating deep artistic shadows that emphasize the minimalist aesthetic of the garment. The overall mood is high-fashion, avant-garde, and sculptural." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvIJX6ti_S1qYcA3csvLEG6OsQkuk1a_4TzreI-g_04lY8njDb_W70VcoCw6GipcEIdxIpdDdmRWamgK0oGSPtQGNpq9zywDC26FMoLt4nA17GQyaTQLCq3J2rP0HUQBHbrtdEnlNJuG1GuKGqUdbrQtKe2ArrROKp621Ltow5SuLzshqjzn5UcQZw-w8yo3wlIdp1b3n9NQS31Lit0PzT0W_F6AsxUveSTDZWWA5vXtL04vgMu00Iexy44DN7DoAyxUAk4xgyvYzF"/>
+<div class="flex flex-col justify-center">
+<p class="font-body-lg text-body-lg max-w-md">Our latest collection explores the intersection of structural purity and wearable art. Each piece is a testament to the slow commerce philosophy.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Overlay Backdrop -->
+<div class="fixed inset-0 bg-black/10 z-50"></div>
+<!-- Mobile Cart Drawer -->
+<aside class="fixed top-0 right-0 h-full w-full sm:w-[90%] md:w-[450px] bg-[#FAF9F6] border-l border-[#D2CFC9] z-[60] flex flex-col shadow-none">
+<!-- Drawer Header -->
+<div class="h-20 px-xs sm:px-sm flex justify-between items-center border-b border-[#D2CFC9]">
+<h2 class="font-label-caps text-label-caps uppercase text-[#1C1B1A]">BAG (2)</h2>
+<button class="flex items-center justify-center p-2 hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined text-[#1C1B1A]" data-icon="close">close</span>
+</button>
+</div>
+<!-- Line Items -->
+<div class="flex-1 overflow-y-auto px-xs sm:px-sm py-md space-y-md">
+<!-- Item 1 -->
+<div class="flex gap-xs">
+<div class="w-[60px] h-[75px] bg-surface-container-low flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Close-up detail of a high-end designer wool coat in charcoal grey. The texture of the fabric is visible under soft studio lighting, showcasing the premium quality and architectural tailoring. The image is cropped tightly to emphasize the silhouette and material within a minimalist, luxury fashion context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGVENkDF-L2GIyMOQXsL0Wr4zy5v28TH5h9qImQa8nMpsBtRncfV2O2FNlSw_dx9dKCiWYhQgl16y0KOVkCX79pt2bdId9Gxjx5Mra1zaL_YZVFePtfhrnJCE4zzkk5gTgVwul9CbNr-IYEOnEjHzj8-utixcCL63tkY5aNwg0p-GLR2cv2_U1HlLNoewGuLBdYvnHAHol39tH8jIR9u9ATnulRNUryD0CUjD7dumPGReUiDrBm44HNu40AM31FurLc35BFlsdBjbP"/>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-label-caps text-label-caps uppercase text-[#1C1B1A]">ARCHITECTURAL COAT</h3>
+<p class="text-[11px] text-outline mt-1 uppercase tracking-tighter">Charcoal / Size M</p>
+</div>
+<span class="font-body-md text-body-md text-[#1C1B1A]">$1,250</span>
+</div>
+<div class="flex items-center gap-xs mt-4">
+<div class="flex items-center border border-[#D2CFC9] h-8">
+<button class="px-2 hover:bg-[#1C1B1A] hover:text-white transition-colors h-full flex items-center">
+<span class="material-symbols-outlined !text-[14px]" data-icon="remove">remove</span>
+</button>
+<span class="px-3 font-label-caps text-[10px]">01</span>
+<button class="px-2 hover:bg-[#1C1B1A] hover:text-white transition-colors h-full flex items-center">
+<span class="material-symbols-outlined !text-[14px]" data-icon="add">add</span>
+</button>
+</div>
+<button class="font-label-caps text-[10px] text-outline uppercase underline underline-offset-4 hover:text-[#1C1B1A] transition-colors">Remove</button>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex gap-xs">
+<div class="w-[60px] h-[75px] bg-surface-container-low flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A minimalist ivory ceramic sculptural vessel placed on a clean marble surface. The lighting is ethereal and bright, emphasizing the organic curves and matte finish of the object. The scene conveys a sense of serene luxury and editorial home decor, consistent with a high-end architectural lifestyle brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkzo-YQ87v1-nmVYXjh2jjCDYHlESjKzB10cB_c5AbrpjQqNPZxArfs2blAcDyq2TvK_vbVBCjDZ73Vf0WSO7DPVY6b5LZcrWADlQHlq9lLniPxttoROvOsKSuCCEuIbEUFZU-Qa8r-xEUzM7n22QYnUMn4qhillTrv1NN-p3CUBduf72r5kFKRFFrbs6fFYZAW2_41UP2k4nx3gcFivn1Pg4nE0JEEBi9aUdUdatb04tXKvstD3QDCqEpDJig1qwNyvDEXw8uStbH"/>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-label-caps text-label-caps uppercase text-[#1C1B1A]">CURVATURE VESSEL</h3>
+<p class="text-[11px] text-outline mt-1 uppercase tracking-tighter">Bone White / OS</p>
+</div>
+<span class="font-body-md text-body-md text-[#1C1B1A]">$340</span>
+</div>
+<div class="flex items-center gap-xs mt-4">
+<div class="flex items-center border border-[#D2CFC9] h-8">
+<button class="px-2 hover:bg-[#1C1B1A] hover:text-white transition-colors h-full flex items-center">
+<span class="material-symbols-outlined !text-[14px]" data-icon="remove">remove</span>
+</button>
+<span class="px-3 font-label-caps text-[10px]">01</span>
+<button class="px-2 hover:bg-[#1C1B1A] hover:text-white transition-colors h-full flex items-center">
+<span class="material-symbols-outlined !text-[14px]" data-icon="add">add</span>
+</button>
+</div>
+<button class="font-label-caps text-[10px] text-outline uppercase underline underline-offset-4 hover:text-[#1C1B1A] transition-colors">Remove</button>
+</div>
+</div>
+</div>
+<!-- Empty space for rhythm -->
+<div class="pt-md border-t border-[#D2CFC9]/50">
+<p class="font-body-md italic text-outline text-[13px] leading-relaxed">
+                    “Design is not for philosophy, it’s for life.” — Each Moxiora piece is selected for its enduring structural integrity.
+                </p>
+</div>
+</div>
+<!-- Sticky Footer -->
+<footer class="p-xs sm:p-sm bg-[#FAF9F6] border-t border-[#D2CFC9]">
+<div class="space-y-xs mb-sm">
+<div class="flex justify-between items-center">
+<span class="font-label-caps text-label-caps uppercase text-outline">Subtotal</span>
+<span class="font-body-lg text-body-lg text-[#1C1B1A]">$1,590.00</span>
+</div>
+<p class="text-[11px] text-outline uppercase tracking-widest leading-normal">
+                    Shipping and taxes calculated at checkout. Free shipping on all orders over $500.
+                </p>
+</div>
+<button class="w-full py-5 bg-[#1C1B1A] text-white font-label-caps text-label-caps uppercase tracking-[0.2em] hover:bg-[#1C1B1A]/90 transition-all active:scale-[0.98]">
+                PROCEED TO CHECKOUT
+            </button>
+<button class="w-full mt-4 py-4 border border-[#1C1B1A] text-[#1C1B1A] font-label-caps text-[10px] uppercase tracking-widest hover:bg-[#1C1B1A] hover:text-white transition-all">
+                CONTINUE SHOPPING
+            </button>
+</footer>
+</aside>
+<!-- Shared Footer Navigation (Hidden behind drawer but required by identity) -->
+<footer class="mt-lg border-t border-[#D2CFC9] py-20 px-6 md:px-16 flex flex-col md:flex-row justify-between items-center gap-md bg-[#FAF9F6]">
+<div class="text-lg font-serif tracking-tighter text-[#1C1B1A]">MOXIORA</div>
+<div class="flex gap-sm">
+<span class="font-serif text-xs uppercase tracking-widest text-[#D2CFC9]">Privacy</span>
+<span class="font-serif text-xs uppercase tracking-widest text-[#D2CFC9]">Terms</span>
+<span class="font-serif text-xs uppercase tracking-widest text-[#D2CFC9]">Journal</span>
+<span class="font-serif text-xs uppercase tracking-widest text-[#D2CFC9]">Contact</span>
+</div>
+<div class="font-serif text-xs uppercase tracking-widest text-[#D2CFC9]">© 2024 MOXIORA. ARCHITECTURAL PURITY IN COMMERCE.</div>
+</footer>
+<script src="../shared/app.js"></script>
+</body></html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Noto+Serif:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#1b1b1b",
+                    "tertiary": "#000000",
+                    "surface-container-low": "#f7f3f2",
+                    "tertiary-fixed": "#e5e2e1",
+                    "surface-container-highest": "#e6e2e1",
+                    "on-primary-fixed-variant": "#484645",
+                    "on-surface-variant": "#4a4640",
+                    "surface-bright": "#fdf8f7",
+                    "surface": "#fdf8f7",
+                    "on-secondary-container": "#6a645a",
+                    "on-primary-fixed": "#1c1b1a",
+                    "surface-tint": "#605e5c",
+                    "secondary-container": "#eae1d5",
+                    "surface-container": "#f1edec",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#cac6c4",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#eae1d5",
+                    "secondary": "#645e54",
+                    "on-secondary-fixed": "#1f1b14",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-background": "#1c1b1b",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed-variant": "#4b463e",
+                    "surface-variant": "#e6e2e1",
+                    "inverse-on-surface": "#f4f0ef",
+                    "primary-fixed": "#e6e2df",
+                    "outline": "#7b766f",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#cec5ba",
+                    "on-tertiary-fixed-variant": "#474746",
+                    "surface-container-high": "#ebe7e6",
+                    "outline-variant": "#ccc6bd",
+                    "tertiary-container": "#1b1b1b",
+                    "inverse-surface": "#313030",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "primary-fixed-dim": "#cac6c4",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-container": "#858383",
+                    "on-primary-container": "#868382",
+                    "primary": "#000000",
+                    "on-surface": "#1c1b1b",
+                    "surface-dim": "#ddd9d8",
+                    "background": "#fdf8f7",
+                    "primary-container": "#1c1b1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0rem",
+                    "lg": "0rem",
+                    "xl": "0rem",
+                    "full": "0rem"
+            },
+            "spacing": {
+                    "xs": "16px",
+                    "xl": "240px",
+                    "md": "64px",
+                    "margin": "64px",
+                    "base": "8px",
+                    "gutter": "32px",
+                    "sm": "32px",
+                    "lg": "120px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Noto Serif"],
+                    "display-xl": ["Noto Serif"]
+            },
+            "fontSize": {
+                    "body-md": ["15px", {"lineHeight": "150%", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-lg": ["64px", {"lineHeight": "120%", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "160%", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "130%", "fontWeight": "400"}],
+                    "display-xl": ["120px", {"lineHeight": "110%", "letterSpacing": "-0.02em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #FAF9F6;
+            margin: 0;
+            padding: 0;
+        }
+        /* Sticky panel offset for navigation */
+        .sticky-details {
+            position: sticky;
+            top: 80px;
+            height: calc(100vh - 80px);
+        }
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF9F6;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D2CFC9;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- TopNavBar -->
+<header class="bg-[#FAF9F6] text-[#1C1B1A] font-serif uppercase tracking-[0.2em] text-sm docked full-width top-0 border-b border-[#D2CFC9] flex justify-between items-center h-20 px-16 w-full fixed z-50">
+<div class="text-2xl font-serif tracking-widest text-[#1C1B1A]">MOXIORA</div>
+<nav class="hidden md:flex gap-sm">
+<a class="text-[#1C1B1A] border-b border-[#1C1B1A] pb-1 hover:text-[#1C1B1A] transition-colors duration-300" href="#">Collections</a>
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors duration-300" href="#">Editorial</a>
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors duration-300" href="#">Archives</a>
+</nav>
+<div class="flex gap-xs">
+<button class="material-symbols-outlined opacity-70 hover:opacity-100 transition-opacity">search</button>
+<button class="material-symbols-outlined opacity-70 hover:opacity-100 transition-opacity">shopping_bag</button>
+<button class="material-symbols-outlined opacity-70 hover:opacity-100 transition-opacity">person</button>
+</div>
+</header>
+<main class="flex flex-col md:flex-row min-h-screen pt-20">
+<!-- 60vw Gallery Section -->
+<section class="w-full md:w-[60vw] flex flex-col">
+<div class="w-full aspect-[4/5] bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A high-fashion editorial photograph of a minimalist structural coat against a brutalist architectural backdrop. The lighting is soft and neutral, emphasizing the rich texture of the fabric and the clean, straight lines of the design. The overall aesthetic is monochromatic with subtle cream and charcoal tones, reflecting a premium and curated digital gallery experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBufn0b5G24R1Ni84GHJ94HSUjJIY3txPvFEKvCHuR4kNwbyI7jUCeKrjGBRfwNuaud5tM4D03zx6nBNdSvshz1OAqxqTiAfEpEF2JyixACze4fwegGZACbb27Q2Y6BD7SlvR0vb1Hc5-ven2TuFOkOTWFV0yy1-e4wqG6N2fGmC_OWJeQApSyud54FcAGwqFodMuVdPIU8S9fy7fEqDgUGY9JDF5XfMtXzdBlj1o9dbk0-d0Z_mwE_ftfUVpO5XSKFx2uE8sIrVC6y"/>
+</div>
+<div class="w-full aspect-[4/5] bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A detailed close-up shot of architectural garment construction, focusing on a precision-stitched lapel and matte black buttons. The scene is bathed in natural, diffused light that creates soft gradients of gray and off-white. The composition is minimalist and intentional, emphasizing the quality and materiality of the product within a high-end luxury context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpkaZu4U6NPPTq3m6uYlw2vXbke2tCqBWYs99eygyLPlkBNyjBzo5dGtg0yC-jG965EesA57JUloQ0NkOZ6CEGjazV2ENCb0U82TZ4xJl87OAJ9piCaEfxVRGYFyt9j9baJF3XqgqKnqichabJfkxJ39TzkPTyBR2BBTRdeMz8IKTmW2I9u0cRxBsh3Azr4IY_z43JzF-KdmESpboEodd0NuYMmi6GvtKg8xLU5H0fK46xVIBQ5EshEtRSs877alnneOOWJzdGxBsm"/>
+</div>
+<div class="w-full aspect-[4/5] bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="An artistic profile shot of a fashion model wearing an avant-garde silhouette, standing in a vast white studio space with sharp geometric shadows. The lighting is high-contrast and dramatic, emphasizing the structural purity of the clothing. The color palette is restricted to ivory, bone, and deep obsidian, maintaining a quiet yet commanding presence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsViDS4XO8Ef9bIg6Ln_8AeVAk4tjoluQf2Yj0OGOU8qW0yL45qa--PlrOqStdzAhgZcrhOrtWxARcpa4L6CBWasOhI4TmlGQC0C-sJ7G5M-A6gf_YxenHc5mms6L5_XjL4kHl4diIoJu1IVwBv0cr2SMaHu-VEeNB8T2CRLJ67eU65QYswPhUaMfCf1HdPX9H-qhCL0SINL9V6psRThlkrt11qmV6oh95AK2M6lcvZL8CS1QflQrv3EVHi-mJWgjStc1RSIauQs0m"/>
+</div>
+</section>
+<!-- 40vw Sticky Details Panel -->
+<aside class="w-full md:w-[40vw] px-md py-md bg-[#FAF9F6] border-l border-[#D2CFC9]">
+<div class="sticky-details flex flex-col">
+<!-- Breadcrumbs -->
+<nav class="mb-xs">
+<ul class="flex gap-2 font-label-caps text-[12px] text-[#8C857B] uppercase tracking-widest">
+<li><a class="hover:text-[#1C1B1A]" href="#">Archives</a></li>
+<li>/</li>
+<li><a class="hover:text-[#1C1B1A]" href="#">Outerwear</a></li>
+<li>/</li>
+<li class="text-[#1C1B1A]">Aethel Coat</li>
+</ul>
+</nav>
+<!-- Title & Price -->
+<div class="mb-md">
+<h1 class="font-headline-md text-[40px] leading-tight text-on-surface mb-xs font-serif">Aethel Structural Coat</h1>
+<p class="font-body-lg text-on-surface-variant">$2,850 USD</p>
+</div>
+<!-- Description -->
+<div class="mb-md">
+<p class="font-body-md text-[#4a4640] leading-relaxed max-w-prose">
+                        Crafted from heavy-weight architectural wool, the Aethel Coat explores the intersection of mid-century tailoring and modern minimalism. Featuring a hidden placket and reinforced internal structure, it provides a commanding silhouette that maintains its form through movement.
+                    </p>
+</div>
+<!-- Product Options -->
+<div class="flex flex-col gap-xs mb-md">
+<label class="font-label-caps text-[#1C1B1A] uppercase text-[10px]">Select Size</label>
+<div class="flex flex-wrap gap-2">
+<button class="px-md py-3 border border-[#1C1B1A] text-[#1C1B1A] font-label-caps text-xs">EU 46</button>
+<button class="px-md py-3 border border-[#D2CFC9] text-[#D2CFC9] font-label-caps text-xs hover:border-[#1C1B1A] hover:text-[#1C1B1A] transition-colors">EU 48</button>
+<button class="px-md py-3 border border-[#D2CFC9] text-[#D2CFC9] font-label-caps text-xs hover:border-[#1C1B1A] hover:text-[#1C1B1A] transition-colors">EU 50</button>
+<button class="px-md py-3 border border-[#D2CFC9] text-[#D2CFC9] font-label-caps text-xs hover:border-[#1C1B1A] hover:text-[#1C1B1A] transition-colors">EU 52</button>
+</div>
+</div>
+<!-- Add to Bag -->
+<button class="w-full h-[56px] bg-[#1C1B1A] text-white font-label-caps uppercase tracking-widest text-sm hover:opacity-90 transition-opacity mb-lg">
+                    Add to Bag
+                </button>
+<!-- Accordion Sections -->
+<div class="flex flex-col border-t border-[#D2CFC9]">
+<div class="py-xs border-b border-[#D2CFC9] flex justify-between items-center cursor-pointer group">
+<span class="font-label-caps uppercase text-xs tracking-widest">Details &amp; Material</span>
+<span class="material-symbols-outlined text-sm group-hover:scale-110 transition-transform">add</span>
+</div>
+<div class="py-xs border-b border-[#D2CFC9] flex justify-between items-center cursor-pointer group">
+<span class="font-label-caps uppercase text-xs tracking-widest">Sizing Guide</span>
+<span class="material-symbols-outlined text-sm group-hover:scale-110 transition-transform">add</span>
+</div>
+<div class="py-xs border-b border-[#D2CFC9] flex justify-between items-center cursor-pointer group">
+<span class="font-label-caps uppercase text-xs tracking-widest">Shipping &amp; Returns</span>
+<span class="material-symbols-outlined text-sm group-hover:scale-110 transition-transform">add</span>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<!-- Editorial Callout Section -->
+<section class="py-lg px-md text-center border-t border-[#D2CFC9] bg-white">
+<h2 class="font-headline-lg italic text-[#1C1B1A] max-w-4xl mx-auto">
+            "Design is not merely what it looks like and feels like. Design is how it functions within the space it occupies."
+        </h2>
+</section>
+<!-- Footer -->
+<footer class="bg-[#FAF9F6] text-[#1C1B1A] font-serif text-xs uppercase tracking-widest border-t border-[#D2CFC9] flex flex-col md:flex-row justify-between items-center py-20 px-16 w-full">
+<div class="text-lg font-serif tracking-tighter mb-md md:mb-0">MOXIORA</div>
+<div class="flex gap-md mb-md md:mb-0">
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors" href="#">Privacy</a>
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors" href="#">Terms</a>
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors" href="#">Journal</a>
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors" href="#">Contact</a>
+</div>
+<div class="text-[#D2CFC9]">
+            © 2024 MOXIORA. ARCHITECTURAL PURITY IN COMMERCE.
+        </div>
+</footer>
+<script src="../shared/app.js"></script>
+</body></html>

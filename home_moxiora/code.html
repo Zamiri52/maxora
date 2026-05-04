@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MOXIORA | Editorial Curation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Cormorant+Garamond:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#1b1b1b",
+                      "tertiary": "#000000",
+                      "surface-container-low": "#f7f3f2",
+                      "tertiary-fixed": "#e5e2e1",
+                      "surface-container-highest": "#e6e2e1",
+                      "on-primary-fixed-variant": "#484645",
+                      "on-surface-variant": "#4a4640",
+                      "surface-bright": "#fdf8f7",
+                      "surface": "#fdf8f7",
+                      "on-secondary-container": "#6a645a",
+                      "on-primary-fixed": "#1c1b1a",
+                      "surface-tint": "#605e5c",
+                      "secondary-container": "#eae1d5",
+                      "surface-container": "#f1edec",
+                      "on-primary": "#ffffff",
+                      "inverse-primary": "#cac6c4",
+                      "on-secondary": "#ffffff",
+                      "secondary-fixed": "#eae1d5",
+                      "secondary": "#645e54",
+                      "on-secondary-fixed": "#1f1b14",
+                      "error": "#ba1a1a",
+                      "on-tertiary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "on-background": "#1c1b1b",
+                      "on-error": "#ffffff",
+                      "on-secondary-fixed-variant": "#4b463e",
+                      "surface-variant": "#e6e2e1",
+                      "inverse-on-surface": "#f4f0ef",
+                      "primary-fixed": "#e6e2df",
+                      "outline": "#7b766f",
+                      "error-container": "#ffdad6",
+                      "secondary-fixed-dim": "#cec5ba",
+                      "on-tertiary-fixed-variant": "#474746",
+                      "surface-container-high": "#ebe7e6",
+                      "outline-variant": "#ccc6bd",
+                      "tertiary-container": "#1b1b1b",
+                      "inverse-surface": "#313030",
+                      "tertiary-fixed-dim": "#c8c6c5",
+                      "primary-fixed-dim": "#cac6c4",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-container": "#858383",
+                      "on-primary-container": "#868382",
+                      "primary": "#000000",
+                      "on-surface": "#1c1b1b",
+                      "surface-dim": "#ddd9d8",
+                      "background": "#fdf8f7",
+                      "primary-container": "#1c1b1a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0px",
+                      "lg": "0px",
+                      "xl": "0px",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xs": "16px",
+                      "xl": "240px",
+                      "md": "64px",
+                      "margin": "64px",
+                      "base": "8px",
+                      "gutter": "32px",
+                      "sm": "32px",
+                      "lg": "120px"
+              },
+              "fontFamily": {
+                      "body-md": ["Inter"],
+                      "label-caps": ["Inter"],
+                      "headline-lg": ["Noto Serif"],
+                      "body-lg": ["Inter"],
+                      "headline-md": ["Noto Serif"],
+                      "display-xl": ["Noto Serif"],
+                      "serif-accent": ["Cormorant Garamond", "serif"]
+              },
+              "fontSize": {
+                      "body-md": ["15px", {"lineHeight": "150%", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "headline-lg": ["64px", {"lineHeight": "120%", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "160%", "fontWeight": "400"}],
+                      "headline-md": ["32px", {"lineHeight": "130%", "fontWeight": "400"}],
+                      "display-xl": ["120px", {"lineHeight": "110%", "letterSpacing": "-0.02em", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-title { font-size: 64px; }
+        .logo-text { font-size: 28px; }
+        .transition-slow { transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1); }
+        .image-zoom:hover img { transform: scale(1.05); }
+        .underline-hover { position: relative; }
+        .underline-hover::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 1px;
+            bottom: -2px;
+            left: 0;
+            background-color: currentColor;
+            transition: height 0.3s ease;
+        }
+        .underline-hover:hover::after {
+            height: 2px;
+        }
+        .frame-border { border: 1px solid #D2CFC9; }
+    </style>
+</head>
+<body class="bg-[#FAF9F6] text-[#1C1B1A] font-body-md selection:bg-primary-container selection:text-white">
+<!-- Header (Shared Component: TopNavBar Logic) -->
+<header class="fixed top-0 left-0 w-full h-20 z-50 flex justify-between items-center px-16 mix-blend-difference text-white">
+<!-- Navigation Links (Left) -->
+<nav class="flex gap-sm font-serif uppercase tracking-[0.2em] text-sm">
+<a class="hover:opacity-70 transition-colors duration-300" href="#">Collections</a>
+<a class="hover:opacity-70 transition-colors duration-300" href="#">Editorial</a>
+<a class="hover:opacity-70 transition-colors duration-300" href="#">Archives</a>
+</nav>
+<!-- Logo (Center) -->
+<div class="absolute left-1/2 -translate-x-1/2">
+<h1 class="logo-text font-serif-accent tracking-widest uppercase">MOXIORA</h1>
+</div>
+<!-- Utility Icons (Right) -->
+<div class="flex items-center gap-sm">
+<button class="hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative h-screen w-full overflow-hidden">
+<div class="absolute inset-0">
+<img alt="Hero Curation" class="w-full h-full object-cover grayscale brightness-75" data-alt="A high-end editorial wide shot of a minimalist concrete architectural space with dramatic shadows and sharp sunlight. A single designer chair sits in the center, reflecting a silent, commanding presence. The scene is rendered in deep blacks and ivory whites to match a luxury fashion publication aesthetic. The mood is serene and avant-garde." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSqlk7wi4MgsnbEv3ysFE-twHRuoVcrn-cWSGYIBNv09F_xUmdmdnTPvsB2Q6nOYSx44Ce0KbY4uT8vtlLBqM4uDkuzrzk7FsGlrcQ0eoPXDB89JFKoPEt8qA4adPQ_TvGpokFZ4wTE2csjO-eJet_qRrktxu7rbX2co2E5EICDVm3DnZwp7mDq5vMvj2sqANjMMJODxMSH3iUJNTxixZCuYH7p1-dS1UAJBJeH42ImqE33tTVO_m4HRD1z2XuYvFKXCFCT5xunx92"/>
+</div>
+<div class="absolute bottom-16 left-16 max-w-2xl">
+<h2 class="hero-title font-serif-accent text-white leading-tight">THE ARCHITECTURAL <br/>PURITY OF FORM</h2>
+</div>
+<div class="absolute bottom-16 right-16">
+<a class="font-label-caps text-white text-body-md underline-hover tracking-widest" href="#">EXPLORE COLLECTIONS</a>
+</div>
+</section>
+<!-- Editorial Curation Grid -->
+<main class="w-full">
+<!-- Block 1: Kitchen (Split 50/50) -->
+<section class="flex flex-col md:flex-row h-auto md:min-h-screen">
+<div class="w-full md:w-1/2 relative overflow-hidden group image-zoom border-r border-[#D2CFC9]">
+<img alt="Kitchen Curation" class="w-full h-full object-cover grayscale transition-slow" data-alt="A minimalist kitchen space featuring matte black cabinetry and a pristine white marble island. Natural light pours in from a large window, creating a soft glow on artisanal ceramic vessels. The composition is balanced and airy, emphasizing a slow digital experience through visual silence. The aesthetic follows mid-century modern architectural theory with sharp lines and no ornamentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBS2Ym4mD3jXL2kEPVgulYtM8pbgtvI-8KioTri8tF6CXA9PDVLxEZpEDE-j9X5LhYYCEcM2eBt-DvoOEZ46PjrZolJS9BExfT4SZXB2khYYTdbFojPH6sBLPqRQEDF5dU-fvTJHRZhV-8brDNLquDyqlSwH9s62UuBs38tzQ8dfXt-uinyowvRNaq1ynQunBUtfObyU03WPvrepjOSnBqH0w6DidyiUROAY4SSHpu682FKeOiqiodaP5qGWZotUB6WKPI3Lvxun-O"/>
+</div>
+<div class="w-full md:w-1/2 flex items-center justify-center bg-[#FAF9F6] p-lg">
+<div class="max-w-md text-center">
+<span class="font-label-caps text-secondary mb-xs block">01 / CULINARY ARTIFACTS</span>
+<h3 class="font-headline-md mb-sm text-[#1C1B1A]">The Kitchen Archive</h3>
+<p class="font-body-md text-[#645e54] mb-md leading-relaxed">A curated selection of implements that prioritize utility without sacrificing the structural purity of the modern home.</p>
+<a class="font-label-caps text-[#1C1B1A] underline-hover inline-block" href="#">VIEW ARCHIVE</a>
+</div>
+</div>
+</section>
+<!-- Block 2: Electronics (Split 50/50 Reversed) -->
+<section class="flex flex-col-reverse md:flex-row h-auto md:min-h-screen border-t border-[#D2CFC9]">
+<div class="w-full md:w-1/2 flex items-center justify-center bg-[#FAF9F6] p-lg">
+<div class="max-w-md text-center">
+<span class="font-label-caps text-secondary mb-xs block">02 / ACOUSTIC THEORY</span>
+<h3 class="font-headline-md mb-sm text-[#1C1B1A]">Precision Audio</h3>
+<p class="font-body-md text-[#645e54] mb-md leading-relaxed">Stripped of all ornamental depth, our electronics range focuses on high-fidelity performance housed in architectural shells.</p>
+<a class="font-label-caps text-[#1C1B1A] underline-hover inline-block" href="#">VIEW ELECTRONICS</a>
+</div>
+</div>
+<div class="w-full md:w-1/2 relative overflow-hidden group image-zoom border-l border-[#D2CFC9]">
+<img alt="Electronics Curation" class="w-full h-full object-cover grayscale transition-slow" data-alt="Monochromatic studio photography of premium headphones resting on a textured gray pedestal. The lighting is high-key and directional, casting long, sharp shadows that emphasize the product's geometry. The overall palette consists of subtle grays and deep blacks, maintaining a neutral frame that feels like a digital gallery experience. The mood is quiet and authoritative." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByiBjRknsUu7DlIxx34-aOiEJ-EDxfo-em5iiCCqpezyiHnox_EmPuK5EWtvsEEoWvEYsuRsDCGlELEK1yOKS__oGZO-_muSgLVPIp0i4SAr-jcmzMzJHUtAyMd_m18jWy7vbyNsixgtQVXbX0z2u_rVaB1IXvAHFSl1jEznvyS0Hjkcvj79jlTxuX_CN_hlBCGQuR51mrhq2JLH3ia39GoCNIMLQFjisdtM3zNkkEmsXYxasorZyFDujKB7J8Brr7ktcctclFUcEa"/>
+</div>
+</section>
+<!-- Editorial Quote -->
+<section class="py-xl px-16 text-center border-t border-b border-[#D2CFC9] bg-white">
+<div class="max-w-4xl mx-auto">
+<p class="font-headline-lg italic text-[#1C1B1A] mb-sm leading-tight">"Design is not for philosophy, it's for life. But life without philosophy is merely survival."</p>
+<span class="font-label-caps tracking-[0.3em]">— THE JOURNAL</span>
+</div>
+</section>
+<!-- Block 3: Fashion (Split 50/50) -->
+<section class="flex flex-col md:flex-row h-auto md:min-h-screen">
+<div class="w-full md:w-1/2 relative overflow-hidden group image-zoom border-r border-[#D2CFC9]">
+<img alt="Fashion Curation" class="w-full h-full object-cover grayscale transition-slow" data-alt="A fashion model wearing a structured, oversized black wool coat standing against an ivory plastered wall. The lighting is harsh and direct, creating high contrast that highlights the textile's texture. The aesthetic is inspired by mid-century avant-garde fashion publications, favoring intentionality over decoration. The mood is sophisticated, prestigious, and minimalist." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFBHSMhYybnNnT0mWmyL1L73rbudFpE9ctY4UY40OtDCXCuK-PLpxbF3Vf3g-N5u70M9tHAH22c-21nw3zeSxD861sHD7sLpWHQSlk1-zkPevjq0TJiXYQcGCN7OYfnEso9zpslb0gWbReO5Dj-CvCI4ByBAyMbhbh4zwHxPvn7ZoYV2MCcM1z-TqFxd_Qe_gdiC9zfs6wGNPsOlreTvxe7OmXmgrBS44p0n-w0mYRILozOVtcmcknc_NrSSASwOQke4w-7kkJ5U77"/>
+</div>
+<div class="w-full md:w-1/2 flex items-center justify-center bg-[#FAF9F6] p-lg">
+<div class="max-w-md text-center">
+<span class="font-label-caps text-secondary mb-xs block">03 / TEXTILE GEOMETRY</span>
+<h3 class="font-headline-md mb-sm text-[#1C1B1A]">The Fashion Edit</h3>
+<p class="font-body-md text-[#645e54] mb-md leading-relaxed">Garments designed as wearable sculpture. Sharp silhouettes and premium fibers define the new seasonal direction.</p>
+<a class="font-label-caps text-[#1C1B1A] underline-hover inline-block" href="#">VIEW FASHION</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component: Footer) -->
+<footer class="bg-[#FAF9F6] border-t border-[#D2CFC9] py-20 px-16 w-full flex flex-col md:flex-row justify-between items-center">
+<div class="flex flex-col items-center md:items-start mb-md md:mb-0">
+<h4 class="text-lg font-serif tracking-tighter uppercase mb-xs">MOXIORA</h4>
+<p class="font-serif text-xs uppercase tracking-widest text-[#D2CFC9]">© 2024 MOXIORA. ARCHITECTURAL PURITY IN COMMERCE.</p>
+</div>
+<nav class="flex gap-md font-serif text-xs uppercase tracking-widest">
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors duration-300" href="#">Privacy</a>
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors duration-300" href="#">Terms</a>
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors duration-300" href="#">Journal</a>
+<a class="text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors duration-300" href="#">Contact</a>
+</nav>
+<div class="mt-md md:mt-0 flex gap-sm">
+<a class="material-symbols-outlined text-sm" data-icon="share" href="#">share</a>
+<a class="material-symbols-outlined text-sm" data-icon="mail" href="#">mail</a>
+</div>
+</footer>
+<!-- Frame Border Overlay (Optional Brand Element) -->
+<div class="fixed inset-0 pointer-events-none border-[1px] border-[#D2CFC9] z-[60] m-4 opacity-50"></div>
+<script src="../shared/app.js"></script>
+</body></html>

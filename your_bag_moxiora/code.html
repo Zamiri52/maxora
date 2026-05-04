@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Noto+Serif:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "tertiary": "#000000",
+                        "surface-container-low": "#f7f3f2",
+                        "tertiary-fixed": "#e5e2e1",
+                        "surface-container-highest": "#e6e2e1",
+                        "on-primary-fixed-variant": "#484645",
+                        "on-surface-variant": "#4a4640",
+                        "surface-bright": "#fdf8f7",
+                        "surface": "#fdf8f7",
+                        "on-secondary-container": "#6a645a",
+                        "on-primary-fixed": "#1c1b1a",
+                        "surface-tint": "#605e5c",
+                        "secondary-container": "#eae1d5",
+                        "surface-container": "#f1edec",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#cac6c4",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#eae1d5",
+                        "secondary": "#645e54",
+                        "on-secondary-fixed": "#1f1b14",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-background": "#1c1b1b",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#4b463e",
+                        "surface-variant": "#e6e2e1",
+                        "inverse-on-surface": "#f4f0ef",
+                        "primary-fixed": "#e6e2df",
+                        "outline": "#7b766f",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#cec5ba",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "surface-container-high": "#ebe7e6",
+                        "outline-variant": "#ccc6bd",
+                        "tertiary-container": "#1b1b1b",
+                        "inverse-surface": "#313030",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "primary-fixed-dim": "#cac6c4",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#858383",
+                        "on-primary-container": "#868382",
+                        "primary": "#000000",
+                        "on-surface": "#1c1b1b",
+                        "surface-dim": "#ddd9d8",
+                        "background": "#fdf8f7",
+                        "primary-container": "#1c1b1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0rem",
+                        "lg": "0rem",
+                        "xl": "0rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "16px",
+                        "xl": "240px",
+                        "md": "64px",
+                        "margin": "64px",
+                        "base": "8px",
+                        "gutter": "32px",
+                        "sm": "32px",
+                        "lg": "120px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "headline-lg": ["Noto Serif"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Noto Serif"],
+                        "display-xl": ["Noto Serif"]
+                    },
+                    "fontSize": {
+                        "body-md": ["15px", {"lineHeight": "150%", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-lg": ["64px", {"lineHeight": "120%", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "160%", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "130%", "fontWeight": "400"}],
+                        "display-xl": ["120px", {"lineHeight": "110%", "letterSpacing": "-0.02em", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* Frame effect */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            border: 1px solid #D2CFC9;
+            pointer-events: none;
+            z-index: 100;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen relative overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="flex justify-between items-center h-20 px-16 w-full fixed top-0 bg-[#FAF9F6] border-b border-[#D2CFC9] z-40">
+<div class="flex items-center gap-sm">
+<span class="text-2xl font-serif tracking-widest text-[#1C1B1A]">MOXIORA</span>
+</div>
+<div class="hidden md:flex gap-sm">
+<a class="font-serif uppercase tracking-[0.2em] text-sm text-[#1C1B1A] border-b border-[#1C1B1A] pb-1" href="#">Collections</a>
+<a class="font-serif uppercase tracking-[0.2em] text-sm text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors duration-300" href="#">Editorial</a>
+<a class="font-serif uppercase tracking-[0.2em] text-sm text-[#D2CFC9] hover:text-[#1C1B1A] transition-colors duration-300" href="#">Archives</a>
+</div>
+<div class="flex items-center gap-xs">
+<button class="material-symbols-outlined text-[#1C1B1A] opacity-70">search</button>
+<button class="material-symbols-outlined text-[#1C1B1A] opacity-100">shopping_bag</button>
+<button class="material-symbols-outlined text-[#1C1B1A] opacity-70">person</button>
+</div>
+</nav>
+<!-- Main Content Background (Mock Storefront) -->
+<main class="pt-20 px-16 pb-lg max-w-screen-2xl mx-auto">
+<header class="py-lg text-center">
+<h1 class="font-display-xl text-display-xl uppercase mb-xs">Objects of Intent</h1>
+<p class="font-body-lg text-body-lg text-outline max-w-2xl mx-auto">A curation of structural silhouettes and architectural form for the modern landscape.</p>
+</header>
+<section class="grid grid-cols-12 gap-gutter">
+<!-- Product Card 1 -->
+<div class="col-span-12 md:col-span-6 lg:col-span-4 border border-outline-variant p-xs">
+<div class="aspect-[3/4] bg-surface-container overflow-hidden mb-xs">
+<img class="w-full h-full object-cover grayscale" data-alt="A high-fashion editorial photograph of a model wearing a structured obsidian black coat with architectural shoulders. The setting is a minimalist white concrete gallery with sharp geometric shadows. The lighting is harsh and dramatic, emphasizing the texture of the high-end fabric against a neutral, airy background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfdPSkwKEiM2VqrL1XHELGKOXFX0ImLUb6A7ixdD2rDwuYFywoRmdot9_L-WFKfP63BSAkx-tXB5u9_PVjTSD1ZdHytnrHJWrJmSfUMCRYH5stl3efQ9IAU5Y07DiygP6t7_eFln0AKX6OZk_44oh-BbXZRXW-vH5u4mBTf8NAIFRkdsDobX_FcJ2twqWU1_c3VbY2lvXcB2Szjl5xxwwdyqzs8oQAIv_deL552M82oQhWcChBGvXUdlB149oh3injZesU9JGjtWZE"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<p class="font-label-caps text-label-caps uppercase">Collection 01</p>
+<h3 class="font-headline-md text-headline-md leading-tight">Monolith Overcoat</h3>
+</div>
+<span class="font-body-lg text-body-lg">$1,250</span>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="col-span-12 md:col-span-6 lg:col-span-4 border border-outline-variant p-xs">
+<div class="aspect-[3/4] bg-surface-container overflow-hidden mb-xs">
+<img class="w-full h-full object-cover" data-alt="An avant-garde fashion shot of a light cream-colored asymmetric silk dress draped over a minimalist mannequin. The studio background is a soft beige with a single 1px black line detail on the wall. The mood is quiet, prestigious, and extremely high-end, utilizing soft natural light from a large window." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgqHKfgMK_hk8mvx7cj_pPSTOs9yas3wAzRf4dWDub7WD9Op51-33PIVRhi23_jkJeXnC1iPrZXEy15us-q_TcRwm-vVzisYAFLEjokH8_RvHPTNlCE_oPpp8Qxu9NJKFvKism21IlUDe7R6d5CtNo0-NGtRag_jmg0ydYhn1Wre63DfLRmAgJZJEWLY3RlT5Y17QUw58nLknFVg2QvHfcDQBBol9matTDlXOmJXYgWqHr3l3Hi1_IcQl5v_aqdAxvyFZENSueA6E0"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<p class="font-label-caps text-label-caps uppercase">Archive</p>
+<h3 class="font-headline-md text-headline-md leading-tight">Draped Column Dress</h3>
+</div>
+<span class="font-body-lg text-body-lg">$890</span>
+</div>
+</div>
+<!-- Editorial Callout -->
+<div class="col-span-12 py-lg flex flex-col items-center justify-center text-center px-md border-y border-outline-variant my-md">
+<span class="font-label-caps text-label-caps mb-xs">Journal 042</span>
+<blockquote class="font-headline-lg text-headline-lg italic max-w-4xl">
+                    "Fashion is the architecture of the soul, a structural response to the void of existence."
+                </blockquote>
+</div>
+</section>
+</main>
+<!-- Cart Overlay & Drawer -->
+<div class="fixed inset-0 z-50 flex justify-end">
+<!-- Backdrop -->
+<div class="absolute inset-0 bg-[#1C1B1A] opacity-20 backdrop-blur-[1px]"></div>
+<!-- Sidebar Drawer (400px wide) -->
+<aside class="relative w-[400px] h-full bg-[#FAF9F6] border-l border-[#D2CFC9] flex flex-col shadow-none">
+<!-- Drawer Header -->
+<header class="flex justify-between items-center h-20 px-xs border-b border-[#D2CFC9]">
+<h2 class="font-label-caps text-label-caps uppercase text-[#1C1B1A]">Bag (2)</h2>
+<button class="material-symbols-outlined text-[#1C1B1A] hover:opacity-70 transition-opacity">close</button>
+</header>
+<!-- Line Items -->
+<div class="flex-1 overflow-y-auto hide-scrollbar px-xs py-md space-y-md">
+<!-- Item 1 -->
+<div class="flex gap-xs">
+<div class="w-[80px] h-[100px] bg-surface-container shrink-0">
+<img class="w-full h-full object-cover" data-alt="A close-up product shot of a tailored charcoal wool jacket with sharp lapels. The garment is presented against a clean white background with flat, even studio lighting. The aesthetic is extremely minimalist and focused on the structural quality of the textile and stitching." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqRJpeVBpvT3N9y4iuQmElKwgsFaHUqBYUnxyRXbN31SFJcg5lN--MtnTzCCNRRXxTx6DPpicaGFNOeSEGftMUadYsXX3hT-iMfQQ-lb3BOQLgPzL7VKWXmtXkO_MwvSVJ0YwSl_OGHz-r5wHIJ6EbYgMR_Exbt33OoWDNhILqgavhCMcpgVwpX2rQy5gdCUuCF8j8BPffhYIspm2oUvw7ZKY0kbRHHcju5sE1DZ2zgg3vHmpJFvZv4IbqlHosapzzsXlNl07kN2nB"/>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-body-md font-bold text-[#1C1B1A] uppercase tracking-tight">Structured Wool Blazer</h4>
+<p class="font-label-caps text-[10px] text-outline uppercase mt-1">Size: Medium</p>
+</div>
+<span class="font-body-md text-[#1C1B1A]">$750</span>
+</div>
+<div class="flex items-center gap-base mt-2">
+<div class="flex items-center border border-[#D2CFC9]">
+<button class="px-2 py-1 hover:bg-surface-container transition-colors">-</button>
+<span class="px-3 font-label-caps text-[11px]">1</span>
+<button class="px-2 py-1 hover:bg-surface-container transition-colors">+</button>
+</div>
+<button class="font-label-caps text-[10px] uppercase underline text-outline ml-auto">Remove</button>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex gap-xs">
+<div class="w-[80px] h-[100px] bg-surface-container shrink-0">
+<img class="w-full h-full object-cover" data-alt="A studio photograph of a crisp white poplin shirt with a unique architectural collar. The image features a high-key lighting setup that creates a pristine, clean-mode atmosphere. The fabric is sharp and perfectly pressed, reflecting a sophisticated and minimal editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdZ-rLKJqNsKHZxRHlOl98hN5qigi0LP6vyxlQTyxrhljf10a2g8b0Tq44Yf89-k7I0b0D1SGeMLHs6VJvDA37ekH6Q5OiHoSjLbB7dBxBByjonJHm8gpaBv91R_6H4MXiovR2o4noW20uDf1pSFm0EP_G-qlNnb5eJc0k2yrn2wmtEjfMZlrc6TRhNqFW9_UCtIBTLcSDMoNYSj4MOm_AtkintDeeaw0tOFIRHSphKFciLjdjiBS7JXvO9PrYgPzFxytIZWBCUzMF"/>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-body-md font-bold text-[#1C1B1A] uppercase tracking-tight">Poplin Shell Shirt</h4>
+<p class="font-label-caps text-[10px] text-outline uppercase mt-1">Size: Small</p>
+</div>
+<span class="font-body-md text-[#1C1B1A]">$320</span>
+</div>
+<div class="flex items-center gap-base mt-2">
+<div class="flex items-center border border-[#D2CFC9]">
+<button class="px-2 py-1 hover:bg-surface-container transition-colors">-</button>
+<span class="px-3 font-label-caps text-[11px]">1</span>
+<button class="px-2 py-1 hover:bg-surface-container transition-colors">+</button>
+</div>
+<button class="font-label-caps text-[10px] uppercase underline text-outline ml-auto">Remove</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky Footer -->
+<footer class="p-xs border-t border-[#D2CFC9] bg-[#FAF9F6]">
+<div class="space-y-xs mb-md">
+<div class="flex justify-between items-center">
+<span class="font-label-caps text-label-caps uppercase text-outline">Subtotal</span>
+<span class="font-body-lg text-body-lg text-[#1C1B1A]">$1,070</span>
+</div>
+<p class="font-body-md text-[12px] text-outline leading-tight">
+                        Shipping and taxes calculated at checkout. Architectural purity guaranteed in every shipment.
+                    </p>
+</div>
+<button class="w-full bg-[#1C1B1A] text-white py-xs font-label-caps text-label-caps uppercase tracking-widest hover:opacity-90 transition-opacity">
+                    Proceed to Checkout
+                </button>
+<div class="mt-xs text-center">
+<button class="font-label-caps text-[10px] uppercase text-[#1C1B1A] tracking-tighter">Continue Browsing</button>
+</div>
+</footer>
+</aside>
+</div>
+<!-- Page Footer (Visible behind drawer overlay) -->
+<footer class="flex flex-col md:flex-row justify-between items-center py-20 px-16 w-full bg-[#FAF9F6] border-t border-[#D2CFC9]">
+<div class="mb-xs md:mb-0">
+<span class="text-lg font-serif tracking-tighter text-[#1C1B1A]">MOXIORA</span>
+</div>
+<div class="flex gap-sm">
+<a class="font-serif text-xs uppercase tracking-widest text-[#D2CFC9] hover:text-[#1C1B1A]" href="#">Privacy</a>
+<a class="font-serif text-xs uppercase tracking-widest text-[#D2CFC9] hover:text-[#1C1B1A]" href="#">Terms</a>
+<a class="font-serif text-xs uppercase tracking-widest text-[#D2CFC9] hover:text-[#1C1B1A]" href="#">Journal</a>
+<a class="font-serif text-xs uppercase tracking-widest text-[#D2CFC9] hover:text-[#1C1B1A]" href="#">Contact</a>
+</div>
+<div class="mt-xs md:mt-0">
+<p class="font-serif text-xs uppercase tracking-widest text-[#D2CFC9]">© 2024 MOXIORA. ARCHITECTURAL PURITY IN COMMERCE.</p>
+</div>
+</footer>
+<script src="../shared/app.js"></script>
+</body></html>

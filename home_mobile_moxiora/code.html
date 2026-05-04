@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#1b1b1b",
+                    "tertiary": "#000000",
+                    "surface-container-low": "#f7f3f2",
+                    "tertiary-fixed": "#e5e2e1",
+                    "surface-container-highest": "#e6e2e1",
+                    "on-primary-fixed-variant": "#484645",
+                    "on-surface-variant": "#4a4640",
+                    "surface-bright": "#fdf8f7",
+                    "surface": "#fdf8f7",
+                    "on-secondary-container": "#6a645a",
+                    "on-primary-fixed": "#1c1b1a",
+                    "surface-tint": "#605e5c",
+                    "secondary-container": "#eae1d5",
+                    "surface-container": "#f1edec",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#cac6c4",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#eae1d5",
+                    "secondary": "#645e54",
+                    "on-secondary-fixed": "#1f1b14",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-background": "#1c1b1b",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed-variant": "#4b463e",
+                    "surface-variant": "#e6e2e1",
+                    "inverse-on-surface": "#f4f0ef",
+                    "primary-fixed": "#e6e2df",
+                    "outline": "#7b766f",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#cec5ba",
+                    "on-tertiary-fixed-variant": "#474746",
+                    "surface-container-high": "#ebe7e6",
+                    "outline-variant": "#ccc6bd",
+                    "tertiary-container": "#1b1b1b",
+                    "inverse-surface": "#313030",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "primary-fixed-dim": "#cac6c4",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-container": "#858383",
+                    "on-primary-container": "#868382",
+                    "primary": "#000000",
+                    "on-surface": "#1c1b1b",
+                    "surface-dim": "#ddd9d8",
+                    "background": "#fdf8f7",
+                    "primary-container": "#1c1b1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "16px",
+                    "xl": "240px",
+                    "md": "64px",
+                    "margin": "64px",
+                    "base": "8px",
+                    "gutter": "32px",
+                    "sm": "32px",
+                    "lg": "120px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Noto Serif"],
+                    "display-xl": ["Noto Serif"]
+            },
+            "fontSize": {
+                    "body-md": ["15px", {"lineHeight": "150%", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-lg": ["64px", {"lineHeight": "120%", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "160%", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "130%", "fontWeight": "400"}],
+                    "display-xl": ["120px", {"lineHeight": "110%", "letterSpacing": "-0.02em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        body {
+            background-color: #FAF9F6;
+        }
+        .frame-border {
+            border: 1px solid #D2CFC9;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-background antialiased overflow-x-hidden">
+<!-- Header: Mobile Specific -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center h-20 px-6 bg-transparent text-white">
+<div class="flex-1">
+<span class="material-symbols-outlined cursor-pointer">menu</span>
+</div>
+<div class="flex-1 text-center">
+<h1 class="text-2xl font-headline-lg tracking-widest uppercase">MOXIORA</h1>
+</div>
+<div class="flex-1 flex justify-end">
+<span class="material-symbols-outlined cursor-pointer" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-[884px] w-full overflow-hidden">
+<div class="absolute inset-0">
+<img alt="Hero Image" class="w-full h-full object-cover grayscale brightness-75" data-alt="A high-fashion editorial portrait of a model in architectural black tailoring against a stark, minimalist concrete wall. The lighting is dramatic and high-contrast, casting long cinematic shadows that emphasize the sharp lines of the clothing. The overall mood is sophisticated, silent, and avant-garde, adhering to a monochrome palette of deep blacks and soft greys. The composition is wide and edge-to-edge, evoking a premium luxury publication feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDa9TihVgp6srl99pWgk_lmqdtvvXpwSnmous64nHaaKzjXJungYNGpo_ix1mWib-kXdHU8JLck1ckIUViUSZ9sQhiHt1mYFx4LXevBqDdU4LB2zz3sGxHpeo7-6IVUWr2-SCeVLNyXKlWJhdxNmHs1ZDiMQNrxozrxDZqAdVKiMoBoCwE4-HoHzM7Mds89WN0SpxJhJxWhvcdF3uQRzNkqTpNIDoNZnhUlLya_Yk7KwetId_PvVl_Cn1zF3x3mz2JIORDyWvFAQIUJ"/>
+</div>
+<div class="absolute bottom-16 left-6 right-6">
+<h2 class="text-[40px] leading-[1.1] font-headline-lg text-white mb-6">The Winter Archive</h2>
+<a class="font-label-caps text-white border-b border-white pb-1 inline-block" href="#">SHOP THE COLLECTION</a>
+</div>
+</section>
+<!-- Content Area with Frame -->
+<main class="relative bg-[#FAF9F6] pt-lg pb-lg px-6 flex flex-col gap-lg">
+<!-- Category Block 1 -->
+<article class="flex flex-col gap-md">
+<div class="w-full aspect-[4/5] overflow-hidden">
+<img alt="Editorial Category" class="w-full h-full object-cover grayscale" data-alt="A minimalist architectural shot of a woman walking through a brutalist courtyard, wearing a flowing sand-colored linen dress. The scene is bathed in soft, natural morning light that highlights the texture of the fabric and the cold stone environment. The color palette is restricted to muted beige, soft white, and charcoal grey, maintaining an airy and premium editorial aesthetic. The composition is balanced with significant negative space to emphasize a slow luxury lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Y80fLo9WyUaguFMABInHSdCZBPyGxq9bqtBAcB9HkdRx6nGYv9kMTlb67pgmoaebW83QtsefC4MrLGTWsIm-IYBQ2GXp6fRO9-vvSrVNDkHULb_KmFWR5JTAu5DAR2z5i_L9XNEe-b7dvq30e6Nn8S8dL6LJ8Ebv7JzKVq-Mc2mzwQYZ_4I10zaDT1ZQxqsHtEpQGxh7Vrc3iWmlZI_dkC13OqDe_zf5dCr2TcTWtDuMx64DxA8afGHKgg5pRv6BurEOKr1-HXOv"/>
+</div>
+<div class="text-center flex flex-col items-center gap-4">
+<h3 class="font-headline-md text-on-surface uppercase tracking-wide">OBJECTS OF ART</h3>
+<p class="font-body-md text-on-surface-variant max-w-[280px]">Curated ceramics and sculptural forms for the modern living space.</p>
+<div class="mt-4">
+<a class="font-label-caps text-on-surface border-b border-on-surface pb-1" href="#">EXPLORE SERIES</a>
+</div>
+</div>
+</article>
+<!-- Editorial Callout -->
+<section class="py-md border-y border-[#D2CFC9]">
+<p class="font-headline-md text-center italic text-on-surface-variant px-4">
+                "Purity of form is the silent language of the discerning soul."
+            </p>
+</section>
+<!-- Category Block 2 -->
+<article class="flex flex-col gap-md">
+<div class="w-full aspect-[4/5] overflow-hidden">
+<img alt="Editorial Fashion" class="w-full h-full object-cover grayscale" data-alt="Close-up detail of high-quality textile textures, featuring a thick wool weave and fine silk in a monochrome arrangement. The image is shot in a studio with soft, directional lighting that creates micro-shadows within the fabric patterns. The aesthetic is clean and focused on tactile luxury, using only shades of off-white, light bone, and deep obsidian. It captures the essence of avant-garde tailoring and architectural garment construction." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiUw9I2b-LcyazAMYhN_z5Vr76Vz1vV01arsezsELIGlCB5JS3pVjnxwZoejWRXiThCOVCQ5sv88icENEQyqBLYk5d9dOMFeC1sI12A6JQgvttQsr-42eP5-9lWCLxdI_uM-w8Y69FeKjwLUOhJxxy9JoCCMhCWcnc7SRf7wGhjg9Gbnq83gnppXp9iQUgkZsZKqeZQ572ODHdSfQrfF5H9NQ31waeARAsc3MAZqXCPCi0m1Epq9cfVTbZam9boTVaDuv_Nc_9QyVt"/>
+</div>
+<div class="text-center flex flex-col items-center gap-4">
+<h3 class="font-headline-md text-on-surface uppercase tracking-wide">THE ESSENTIALS</h3>
+<p class="font-body-md text-on-surface-variant max-w-[280px]">Foundational pieces designed to transcend seasonal trends.</p>
+<div class="mt-4">
+<a class="font-label-caps text-on-surface border-b border-on-surface pb-1" href="#">VIEW CURATION</a>
+</div>
+</div>
+</article>
+<!-- Category Block 3 -->
+<article class="flex flex-col gap-md">
+<div class="w-full aspect-[4/5] overflow-hidden">
+<img alt="Storefront Interior" class="w-full h-full object-cover grayscale" data-alt="The interior of a high-end minimalist boutique characterized by wide open spaces, raw concrete floors, and single steel racks holding black garments. A large window lets in diffuse white light, creating a gallery-like atmosphere where the space itself is part of the art. The scene is devoid of people, emphasizing the architectural purity and the quiet luxury of the environment. The color palette is strictly limited to grey tones, black, and ivory." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy_hFx32yATs1Fo1gykTfOdHNnu3jyFOvnkvGHrUoH49zEUslnbZwnT4Ay_pBuqp86xRKjMoU5gePZ3RU-WliVKb5CpCoBV4bD5fwTwuhTjlZL08c_KM09Qd1WEjfMI3tL4MKlYT5gj8PRdaTJt_dmNJaAFC4-rma0iDK1IKwIxrrTo4UKbIJxdfJh090VHem7JJ0zv-vU-U4RV_xalaJRVN57b_PeiTuDgUbwNBDfU2MGL9BQkWzmkR5FKhj9CSi3JP9qA7RnEqbd"/>
+</div>
+<div class="text-center flex flex-col items-center gap-4">
+<h3 class="font-headline-md text-on-surface uppercase tracking-wide">ARCHIVES</h3>
+<p class="font-body-md text-on-surface-variant max-w-[280px]">A retrospective of avant-garde silhouettes from previous seasons.</p>
+<div class="mt-4">
+<a class="font-label-caps text-on-surface border-b border-on-surface pb-1" href="#">DISCOVER MORE</a>
+</div>
+</div>
+</article>
+</main>
+<!-- Footer -->
+<footer class="bg-[#FAF9F6] border-t border-[#D2CFC9] py-20 px-6 flex flex-col items-center gap-10">
+<h2 class="font-headline-lg text-lg tracking-tighter text-on-surface uppercase">MOXIORA</h2>
+<div class="flex flex-col items-center gap-4">
+<ul class="flex flex-wrap justify-center gap-6">
+<li><a class="font-label-caps text-on-surface-variant uppercase" href="#">Privacy</a></li>
+<li><a class="font-label-caps text-on-surface-variant uppercase" href="#">Terms</a></li>
+<li><a class="font-label-caps text-on-surface-variant uppercase" href="#">Journal</a></li>
+<li><a class="font-label-caps text-on-surface-variant uppercase" href="#">Contact</a></li>
+</ul>
+</div>
+<p class="font-label-caps text-[10px] text-center text-outline-variant tracking-[0.2em] uppercase leading-loose">
+            © 2024 MOXIORA. ARCHITECTURAL PURITY IN COMMERCE.
+        </p>
+</footer>
+<script src="../shared/app.js"></script>
+</body></html>
